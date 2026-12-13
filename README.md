@@ -1,5 +1,15 @@
 # reels-ediane
 
+## Fluxo atual (vídeos reais da Ediane)
+
+1. A Ediane sobe os vídeos brutos na pasta do Google Drive "Ediane - Reels".
+2. `editor/editar_reel.py edicao.json saida.mp4 --previa previa.jpg` corta, junta, enquadra em 9:16 e escreve as frases de efeito (amarelo com contorno, fonte Instrument Serif, estilo dos Reels dela).
+3. Ela recebe o vídeo pronto, a legenda e os áudios em alta sugeridos, escolhe o áudio no Instagram/Edits e publica (a API do Windsor não anexa áudio da biblioteca do Instagram).
+
+`edicoes/` guarda os JSON de cada edição. Os vídeos brutos não vão para o repositório (ele é público).
+
+## Engine antigo (Reels gerados com voz sintética)
+
 Pipeline automático dos Reels de @edianebernhardt_ugc (maternidade com bebê de 0 a 2 anos como eixo, com moda e gastronomia; tom leve e bem-humorado).
 
 - `engine/setup_voz.sh` instala a voz feminina pt-BR (Kokoro, voz "pf_dora").
