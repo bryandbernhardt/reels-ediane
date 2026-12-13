@@ -1,0 +1,50 @@
+{
+  "handle": "@edianebernhardt_ugc",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Introdução alimentar",
+      "text": "Papinha no liquidificador? Pausa.",
+      "dur": 3.0,
+      "voz": "Se a papinha do seu bebê sai do liquidificador parecendo vitamina, a gente precisa conversar."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Garfo, não liquidificador",
+      "body": "O Guia Alimentar do Ministério da Saúde orienta amassar com o garfo. Sem peneira, sem mixer.",
+      "dur": 4.5,
+      "voz": "O guia alimentar do Ministério da Saúde, para crianças menores de dois anos, orienta amassar a comida com o garfo. Nada de liquidificador, peneira ou mixer."
+    },
+    {
+      "type": "lista",
+      "title": "O ponto certo",
+      "estilo": "check",
+      "items": [
+        "Bem cozida e macia",
+        "Firme: não escorre da colher",
+        "Carne bem picadinha",
+        "Sem açúcar e sem mel até os 2 anos"
+      ],
+      "dur": 7.0,
+      "voz": "O ponto certo é assim: bem cozida, macia, e firme, a ponto de não escorrer da colher. A carne, bem picadinha. E nada de açúcar, nem mel, até os dois anos."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Vai sujar tudo. E tá tudo bem.",
+      "body": "Babador, paninho por perto e paciência. A bagunça passa.",
+      "dur": 4.0,
+      "voz": "E sim, vai sujar tudo. Cadeirinha, chão, cabelo, a sua blusa preferida. Babador, paninho por perto, e respira."
+    },
+    {
+      "type": "cta",
+      "text": "Salva pra próxima papinha",
+      "sub": "Siga @edianebernhardt_ugc",
+      "assinatura": "maternidade real, com humor",
+      "dur": 3.2,
+      "voz": "Salva esse vídeo pra próxima papinha, e me segue pra mais maternidade real, com humor."
+    }
+  ],
+  "legenda": "Papinha no liquidificador? Pausa. 🥄\n\nO Guia Alimentar para Crianças Brasileiras Menores de 2 Anos (Ministério da Saúde, 2019) orienta amassar os alimentos com o garfo e picar bem os mais duros, como a carne. Liquidificador, mixer e peneira ficam de fora: a textura mais grossa ajuda o bebê a aprender a mastigar.\n\nO ponto certo:\n✅ Bem cozida e macia\n✅ Firme, sem escorrer da colher\n✅ Carne bem picadinha\n✅ Sem açúcar e sem mel até os 2 anos\n\nE vai sujar tudo. Faz parte 😅\n\nNa sua casa a papinha é de garfo ou de liquidificador? Conta aqui 👇\n\nFonte: Guia Alimentar para Crianças Brasileiras Menores de 2 Anos, Ministério da Saúde. Dúvidas sobre o seu bebê? Fale com o pediatra.\n\n💾 Salva pra próxima papinha\n\n#introducaoalimentar #papinhadebebe #maternidadereal #maedeprimeiraviagem"
+}
