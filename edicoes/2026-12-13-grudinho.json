@@ -1,0 +1,34 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/WA0035.mp4",
+      "inicio": 0.9,
+      "fim": 9.1,
+      "drive_id": "1BLJaTVOUMCLo0lE2NhRlR4lydc5fc4HK"
+    },
+    {
+      "arquivo": "../brutos/WA0036.mp4",
+      "inicio": 0.0,
+      "drive_id": "1_fQujH1i6mz4zthEmSZXBBLbD2eglLCe"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Ninguém me avisou que eu ia\nganhar um grudinho\n24 horas por dia...",
+      "de": 0.0,
+      "ate": 8.2
+    },
+    {
+      "texto": "...e que eu ia amar\ncada segundo",
+      "de": 8.2
+    }
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 1.0,
+  "legenda": "Grudinho oficial da casa 🫶\n\nQuem aí também não consegue nem ir ao banheiro sozinha? 😅 As mamães vão entender 🥹\n\n#maternidadereal #vidademae #amordemae #bebe",
+  "audios_sugeridos": [
+    "Yellow - Coldplay",
+    "The Night We Met (versão slowed acoustic)",
+    "December Magic - Peaceful Reveries"
+  ]
+}

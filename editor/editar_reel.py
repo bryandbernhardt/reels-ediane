@@ -2,7 +2,7 @@
 """Edita um Reel a partir dos videos da Ediane: corta, junta, enquadra em 9:16
 e escreve frases de efeito no estilo "texto amarelo com contorno".
 
-Uso: python3 editar_reel.py edicao.json saida.mp4 [--previa previa.jpg]
+Uso: python3 editar_reel.py edicao.json saida.mp4 [--previa previa.jpg] [--max-mb 6.8]
 
 edicao.json:
 {
@@ -95,7 +95,7 @@ def render_texto(texto, tam=TAM):
     return out
 
 
-def main(cfg_path, out_path, previa=None):
+def main(cfg_path, out_path, previa=None, max_mb=None):
     cfg = json.load(open(cfg_path, encoding="utf-8"))
     raiz = os.path.dirname(os.path.abspath(cfg_path))
     tmp = tempfile.mkdtemp(prefix="edit_")
@@ -148,7 +148,12 @@ def main(cfg_path, out_path, previa=None):
         cmd += ["-filter_complex", ";".join(filt), "-map", f"[{last}]"]
     else:
         cmd += ["-map", "0:v"]
-    cmd += ["-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+    if max_mb:   # cabe no limite de upload (ex.: 6.8 MB para o conector do Drive)
+        kbps = int(max_mb * 8192 * 0.94 / total) - 160
+        vcod = ["-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{kbps * 2}k"]
+    else:
+        vcod = ["-crf", "19"]
+    cmd += ["-map", "0:a", "-c:v", "libx264", "-preset", "veryfast"] + vcod + ["-pix_fmt", "yuv420p",
             "-c:a", "copy", "-t", f"{total:.3f}", "-movflags", "+faststart", out_path]
     subprocess.run(cmd, check=True)
     if previa:   # uma tela por frase, para conferir
@@ -168,6 +173,7 @@ def main(cfg_path, out_path, previa=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    prev = a[a.index("--previa") + 1] if "--previa" in a else None
-    pos = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] != "--previa")]
-    main(pos[0], pos[1], prev)
+    opt = lambda k: a[a.index(k) + 1] if k in a else None
+    pos = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--previa", "--max-mb"))]
+    mb = opt("--max-mb")
+    main(pos[0], pos[1], opt("--previa"), float(mb) if mb else None)
