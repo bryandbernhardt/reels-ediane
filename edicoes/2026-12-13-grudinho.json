@@ -25,10 +25,25 @@
   ],
   "posicao_texto": 0.66,
   "som_original": 1.0,
-  "legenda": "Grudinho oficial da casa 🫶\n\nQuem aí também não consegue nem ir ao banheiro sozinha? 😅 As mamães vão entender 🥹\n\n#maternidadereal #vidademae #amordemae #bebe",
+  "legenda": "Grudinho oficial da casa 🫶\n\nNinguém avisa que, quando o bebê chega, você ganha uma sombrinha 24 horas por dia... e que vai amar cada segundo 🥹\n\nMaternidade real é isso: não dá pra ir nem ao banheiro sozinha, mas o coração fica cheio 💛\n\nQuem aí também vive com um grudinho no colo? Conta aqui nos comentários 👇\nMarca uma mãe que vai se identificar 😅\n\n💾 Salva pra lembrar dessa fase\n➡️ Me segue pra mais vida de mãe e rotina com bebê, com humor\n\n#maternidadereal #vidademae #rotinacombebe #amordemae #bebe",
   "audios_sugeridos": [
-    "Yellow - Coldplay",
-    "The Night We Met (versão slowed acoustic)",
-    "December Magic - Peaceful Reveries"
+    {
+      "nome": "Yellow - Coldplay",
+      "por_que": "Está entre os áudios em alta desta semana nos Reels e tem o clima doce que combina com mãe e bebê sorrindo.",
+      "fonte": "SocialPilot, lista de 2 a 10/12/2026",
+      "url": "https://www.socialpilot.co/blog/instagram-reels-trends"
+    },
+    {
+      "nome": "The Night We Met (versão slowed acoustic)",
+      "por_que": "Aparece nos levantamentos de dezembro como o som das edições emotivas e nostálgicas, bom para a virada da segunda frase.",
+      "fonte": "Mean CEO, tendências de dezembro de 2026",
+      "url": "https://blog.mean.ceo/instagram-reels-trends-december-2026/"
+    },
+    {
+      "nome": "December Magic - Peaceful Reveries",
+      "por_que": "É o som mais usado nos Reels nesta semana e combina com o clima de fim de ano.",
+      "fonte": "Virlo, atualizado em 12/12/2026",
+      "url": "https://virlo.ai/data/trending-songs-on-instagram"
+    }
   ]
 }
