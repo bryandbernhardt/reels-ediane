@@ -1,0 +1,68 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 3.5,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 3.5,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Sair de casa com bebê\né uma expedição...",
+      "de": 0.0,
+      "ate": 3.5
+    },
+    {
+      "texto": "com um copiloto\nmuito expressivo",
+      "de": 3.5,
+      "ate": 7.0
+    },
+    {
+      "texto": "...e a melhor\ncompanhia do mundo",
+      "de": 7.0
+    }
+  ],
+  "posicao_texto": 0.64,
+  "som_original": 0.0,
+  "legenda": "Sair de casa com bebê é uma expedição 🚗😅\n\nMochila, bolsa, mais uma bolsa \"só por garantia\"... e quando a gente finalmente senta no carro, o copiloto lá atrás já está com aquela cara séria de quem vai avaliar o passeio 👀\n\nMas é isso a maternidade real: dá trabalho, sai do roteiro e, no fim, vira um bebê rindo junto com a gente. Rotina com bebê é caos com a melhor companhia do mundo 💛\n\nO que nunca pode faltar na sua bolsa quando você sai com o bebê? Conta aqui nos comentários 👇\nMarca uma mãe que leva a casa inteira no carro 😂\n\n💾 Salva pra lembrar dessa fase\n➡️ Me segue pra mais vida de mãe e rotina com bebê, com leveza e humor\n\n#maternidadereal #vidademae #maternidadenuaecrua #maternidadeleve #bebesfofos",
+  "seo_por_que": [
+    "A palavra-chave principal \"sair de casa com bebê\" abre a 1ª linha, antes do \"mais\", e também é a primeira frase escrita na tela, como recomenda a dica de SEO do brief (Agenciagram, 21/04/2026: palavra-chave nas 2 primeiras linhas e no primeiro frame).",
+    "O texto usa de forma natural outras palavras-chave do brief: \"maternidade real\", \"bebê rindo\", \"rotina com bebê\" e \"vida de mãe\".",
+    "A pergunta sobre o que não pode faltar na bolsa é fácil de responder e puxa comentários; o \"Marca uma mãe que leva a casa inteira no carro\" estimula compartilhamento por identificação.",
+    "O CTA de salvar e seguir reforça sinais de engajamento que o Instagram valoriza.",
+    "5 hashtags de nicho do brief no fim: #maternidadereal e #vidademae (núcleo do tom), #maternidadenuaecrua (humor de vida real, combina com a selfie no carro), #maternidadeleve (tom leve) e #bebesfofos (foto do filtro e gargalhada). Ficaram de fora #maedemenino (gênero não confirmado) e #rotinacombebe (sem número de posts na fonte)."
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Hot Cocoa Swing - Peaceful Reveries",
+      "por_que": "É 'the fastest-growing sound on the list' da SocialPilot (estágio 'Rising', 61K Reels) e 2º lugar por Reels novos em 7 dias na Virlo (55 Reels), e o swing leve e brincalhão acompanha bem a 'expedição' de sair de casa e a virada para a gargalhada.",
+      "fonte": "SocialPilot (14/12/2026) + Virlo (15/12/2026)",
+      "url": "https://socialpilot.co/blog/instagram-reels-trends/"
+    },
+    {
+      "nome": "Rockin' Around the Christmas Tree - Brenda Lee",
+      "por_que": "Está no estágio 'Peak' com 2M Reels e 'No. 1 on Spotify in the U.S.' segundo a SocialPilot, e o ritmo alegre e engraçado combina com a careta do filtro e o final feliz da risada juntos (atenção: em 'Peak', pode estar saturando).",
+      "fonte": "SocialPilot, Instagram Reels Trends (14/12/2026)",
+      "url": "https://socialpilot.co/blog/instagram-reels-trends/"
+    },
+    {
+      "nome": "Christmas (Baby Please Come Home) - Darlene Love",
+      "por_que": "Está no estágio 'Peak' com 226K Reels e 'top-20 on Spotify in both the U.S. and the UK' segundo a SocialPilot, e o clima festivo e animado, com 'baby' no refrão, casa com o rolê de carro e a frase final sobre a melhor companhia.",
+      "fonte": "SocialPilot, Instagram Reels Trends (14/12/2026)",
+      "url": "https://socialpilot.co/blog/instagram-reels-trends/"
+    }
+  ]
+}
