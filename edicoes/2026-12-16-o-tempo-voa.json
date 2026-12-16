@@ -1,0 +1,57 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 3.0,
+      "fim": 10.8,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "O tempo voa: ontem\nera um bebezinho\nno meu colo...",
+      "de": 0.0,
+      "ate": 7.8
+    },
+    {
+      "texto": "...hoje já me olha\ncomo quem tem\nmuito pra me contar.",
+      "de": 7.8
+    }
+  ],
+  "posicao_texto": 0.64,
+  "som_original": 0.0,
+  "legenda": "O tempo voa demais com bebê 🥹\n\nOntem era um recém-nascido de macacão, dormindo de ladinho e sorrindo de olhos fechados. Hoje é esse olhar atento, sério, como quem tem um assunto importante pra conversar comigo 💛\n\nNa maternidade real, é só piscar e o bebê já está crescendo bem na nossa frente. Dá vontade de pausar cada fase.\n\nQual foi o momento em que você sentiu que o tempo estava voando? Escreve aqui pra mim 👇\nMarca uma mãe que também queria um botão de pausar 🥲\n\n💾 Salva pra lembrar de aproveitar cada fase\n➡️ Me segue pra mais vida de mãe e fases do bebê contadas com carinho\n\n#otempovoa #bebecrescendo #maternidadereal #vidademae #maternidadeleve",
+  "seo_por_que": [
+    "A palavra-chave principal \"o tempo voa\" abre a 1ª linha (\"O tempo voa demais com bebê\"), antes do \"mais\", e também está na primeira frase escrita na tela, no primeiro frame, como recomenda a dica de SEO do brief (Agenciagram, 21/04/2026: palavra-chave nas 2 primeiras linhas e reforço triplo tela + legenda).",
+    "O texto usa de forma natural outras palavras-chave do brief: \"recém-nascido\", \"maternidade real\" e \"vida de mãe\", mais uma variação de \"bebê crescendo\" (\"o bebê já está crescendo\"), reforçada na hashtag #bebecrescendo, com 2 parágrafos curtos para dar densidade semântica (mLabs, 09/12/2026).",
+    "A frase da tela (\"ontem era um bebezinho no meu colo... hoje já me olha...\") traz a ideia de \"ontem cabia no colo\" em forma neutra e segue o formato antes x agora de crescimento (Dash Social 15/12/2026), ligando o recém-nascido dormindo ao bebê maior olhando a mãe.",
+    "A pergunta sobre quando o tempo pareceu voar é emotiva e fácil de responder; o \"Marca uma mãe que também queria um botão de pausar\" puxa compartilhamento por identificação. O CTA de salvar e seguir reforça sinais de engajamento.",
+    "5 hashtags de nicho, dentro do limite do Instagram (Tecnoblog, 19/12/2025): #otempovoa e #bebecrescendo (específicas do tema de hoje), #maternidadereal e #vidademae (núcleo do perfil) e #maternidadeleve (tom leve). Ficaram de fora #maedemenino (gênero não confirmado nos clipes) e #maedeprimeiraviagem (não está confirmado que é o primeiro bebê)."
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Time - Pink Floyd",
+      "por_que": "Entrou na lista da Dash Social em novembro de 2026, com 470K Reels, e é usado em vídeos nostálgicos de 'before-and-after' que mostram crescimento, marcos e transformações, exatamente o antes x agora deste vídeo, com a virada do recém-nascido para o bebê maior.",
+      "fonte": "Dash Social (atualizado em 15/12/2026)",
+      "url": "https://www.dashsocial.com/blog/trending-instagram-reels-songs"
+    },
+    {
+      "nome": "SHINE YOUR LIGHT - JVKE, Forrest Frank",
+      "por_que": "Está em 8º lugar (empatado com o 7º, ambos com 36 Reels) por Reels novos em 7 dias na Virlo e tem 185K Reels com clima 'uplifting' em montagens de crescimento segundo a Dash Social, e o tom emotivo e para cima casa com a entrada da foto em que o bebê olha a mãe na luz dourada.",
+      "fonte": "Virlo (16/12/2026) + Dash Social (15/12/2026)",
+      "url": "https://virlo.ai/data/trending-songs-on-instagram"
+    },
+    {
+      "nome": "Driving Home for Christmas - Chris Rea",
+      "por_que": "Está no estágio 'Rising' com 66K Reels e clima 'Nostalgic, warm' segundo a SocialPilot, e a nostalgia acolhedora de fim de ano acompanha bem a lembrança do recém-nascido e o colo da segunda cena.",
+      "fonte": "SocialPilot, Instagram Reels Trends (14/12/2026)",
+      "url": "https://socialpilot.co/blog/instagram-reels-trends/"
+    }
+  ]
+}
