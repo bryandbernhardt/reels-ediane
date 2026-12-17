@@ -1,0 +1,57 @@
+{
+  "clips": [
+    {"arquivo": "../brutos/FOTO_0D42.mp4", "inicio": 0.0, "fim": 4.5, "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"},
+    {"arquivo": "../brutos/FOTO_6B82.mp4", "inicio": 0.0, "fim": 4.0, "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"},
+    {"arquivo": "../brutos/FOTO_2694.mp4", "inicio": 0.0, "fim": 5.5, "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"}
+  ],
+  "textos": [
+    {"texto": "Toda mãe tentando\na foto perfeita\ncom o bebê:", "de": 0.0, "ate": 4.5},
+    {"texto": "...e o bebê\ncom outros planos", "de": 4.5, "ate": 8.5},
+    {"texto": "Envia pra mãe com\nmil fotos assim\nna galeria", "de": 8.5}
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que tem a galeria cheia de fotos assim 📸😂\n\nA gente planeja tudo: luz dourada, colo, olhar apaixonado... e aí o bebê resolve que hoje a foto vai seguir outro roteiro. Humor de mãe é rir da tentativa e guardar todas, inclusive as tortas.\n\nNa maternidade real, a foto perfeita quase nunca é a planejada. É a da careta, a da gargalhada, a que saiu sem querer 💛\n\nQual é a foto mais engraçada do seu bebê que está aí no seu celular? Conta aqui 👇\nEnvia pra uma mãe que vive tentando a foto perfeita 😅\n\n💾 Salva pra rir de novo quando a galeria lotar\n➡️ Me segue pra mais maternidade real com humor (e fotos que não saíram como planejado)\n\n#maternidadereal #maternidadecomhumor #vidademae #bebesengracados #humordemae",
+  "seo_por_que": [
+    "1ª linha curta já é a chamada de envio ('Envia pra mãe que...'), que aparece antes do 'mais' e conversa com o dado de que 84% dos brasileiros compartilham conteúdo do Instagram (Opinion Box via mLabs, em referencias/brasil.md).",
+    "Palavras-chave do brief escritas de forma natural nos parágrafos: 'humor de mãe' e 'maternidade real' ('vida de mãe' fica só na hashtag #vidademae).",
+    "Pergunta concreta e fácil de responder (a foto mais engraçada do celular) para puxar comentários, mais uma segunda chamada de envio.",
+    "Estrutura do exemplo aprovado (gancho, 2 parágrafos curtos, pergunta + envio, salva + segue, hashtags), sem inventar fatos: só descreve o que aparece nas três fotos.",
+    "5 hashtags de nicho brasileiras do brief, misturando uma grande (#maternidadereal) com as de humor (#maternidadecomhumor, #bebesengracados, #humordemae)."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@maedegemeoss (TikTok)",
+      "url": "https://www.tiktok.com/@maedegemeoss/video/7069368657444490501",
+      "o_que_inspirou": "Referência só de ESTRUTURA (vídeo de 27/02/2022, fora da janela de 14 dias): identificação de mãe com humor e pergunta curta de 'vocês também?', que aqui virou 'Toda mãe tentando...' na tela e a pergunta da legenda."
+    },
+    {
+      "criadora": "@laismouradesouza, @vida6silveira, @candyatb_off, @vanessaalthman (trend 'Quem a criança olha primeiro')",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/quem-a-crianca-olha-primeiro-trend-nas-redes-mostra-vinculo-afetivo-entre-pais-e-filhos",
+      "o_que_inspirou": "Referência só de ESTRUTURA (notícia de 08/05/2026, fora da janela de 14 dias): expectativa dos pais e virada pela reação do bebê, convidando o público a marcar alguém."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Conto de Fadas (Ao Vivo) - Israel & Rodolffo",
+      "prioridade": "alta_br",
+      "por_que": "Está na lista da Metricool de músicas em alta no Instagram no Brasil, com cerca de 17,8 mil Reels novos em 28 dias e o maior crescimento da lista (9.799%), e a própria página indica para expectativa x realidade, exatamente a virada da foto dourada para a cara do filtro.",
+      "fonte": "Metricool, Músicas em alta no Instagram: novembro de 2026 (23/11/2026, atualizada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Uni, Duni, Tê - Trem da Alegria e The Fevers",
+      "prioridade": "alta_br",
+      "por_que": "É a 2ª da lista da Metricool no Brasil, com cerca de 37 mil Reels novos em 28 dias e indicada para montagens divertidas, e o clima infantil e brincalhão combina com o bebê de olhos e bocão gigantes.",
+      "fonte": "Metricool, Músicas em alta no Instagram: novembro de 2026 (23/11/2026, atualizada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Clareou - Xande de Pilares",
+      "prioridade": "alta_br",
+      "por_que": "Está na lista da Metricool de músicas em alta no Instagram no Brasil, com cerca de 16,3 mil Reels novos em 28 dias, e o refrão otimista casa com o final na gargalhada da selfie.",
+      "fonte": "Metricool, Músicas em alta no Instagram: novembro de 2026 (23/11/2026, atualizada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    }
+  ]
+}
