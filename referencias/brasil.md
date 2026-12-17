@@ -1,0 +1,41 @@
+# Referências do Brasil: maternidade no Instagram
+
+Pesquisa de 17/12/2026. O perfil e o público são brasileiros. As tendências vêm de conteúdos brasileiros do mesmo nicho (mães com bebê, maternidade real, humor de mãe). As músicas sugeridas são as que aparecem nesses conteúdos.
+Atualize este arquivo quando achar contas ou fontes melhores. Não grave aqui métricas da conta da Ediane, porque o repositório é público.
+
+## Contas brasileiras de referência
+
+### Do mesmo porte ou um pouco maiores (as mais úteis para copiar a ESTRUTURA)
+Fonte: Modash, "Top 20 Mom Influencers in São Paulo" e "Top 20 Brazilian Family Influencers" (dez/2026). ER = taxa de engajamento. Plays = média de reproduções por Reel.
+
+| Conta | Seguidores | ER | Plays médios | Observação |
+|---|---|---|---|---|
+| @maevoadora (Adri Mariani) | 18,1 mil | 3,9% | 6,6 mil | mãe, SP |
+| @thalytalima_s | 14,5 mil | 4,57% | 12,5 mil | Reels de maternidade |
+| @carolcguth | 52,8 mil | 3,65% | 27,3 mil | mãe, SP |
+| @emyllecosta | 11,5 mil | 1,86% | 5,6 mil | mãe, SP |
+| @thaliguedes | 25,8 mil | 1,06% | 9,3 mil | mãe, SP |
+| @luanacdametto | 213 mil | 3,48% | 150 mil | mãe, SP |
+| @monicapellet | 165 mil | 3,95% | 30,4 mil | mãe, SP |
+| @rafanemvem | 585 mil | 8,54% | 344 mil | mãe, SP, engajamento muito alto |
+
+Perfis de humor de mãe encontrados na busca, ainda sem métricas: @shelly.lima_oficial (bio: "humor, maternidade, vida real"), @memesdemae, @maternidadesemfiltro23, @andressareiis (maternidade real com humor, segundo a Influency.me).
+
+### Grandes (servem para ver o que vira assunto, não para comparar números)
+Ranking da Influency.me para o Dia das Mães de 2026, divulgado pelo Meio & Mensagem em 08/05/2026: @viihtube (32,6 mi), @flaviacalina, @biaben, @renatadarzi, @tata, @rufislore (humor), @luabenficaa (maternidade real jovem), @gentilfernanda (humor e trends em família), @dudareisb, @bianca, @thailaayala, @juliafaria, @nathaliebarros, @gioewbank.
+
+## Números do Brasil
+- **Horário:** 47% dos brasileiros acessam o Instagram mais entre 18h e meia-noite: 20% das 18h às 20h e 27% das 20h à meia-noite (Opinion Box, Pesquisa Instagram no Brasil 2026, citada pela mLabs em 13/12/2026). Por isso o horário sugerido continua 20h30.
+- **Compartilhamento:** 84% dos brasileiros compartilham conteúdo do Instagram com outras pessoas, e Humor está entre os maiores interesses, com 45% (Opinion Box, dez/2025, n=1.102, via mLabs).
+- **Tamanho das contas:** 78% dos perfis de criadores no Brasil são nano ou micro, com até 50 mil seguidores (Forbes Brasil, abr/2026).
+- **Engajamento:** a média global de engajamento dos Reels é de 0,48% (Socialinsider, 3º tri/2026). Contas de 1 a 5 mil seguidores têm cerca de 580 visualizações por Reel. Creators brasileiros fora do eixo Rio-SP chegam a 5,76% de engajamento médio (Radar Brasis Bahia, Meio & Mensagem, 09/04/2026).
+
+## De onde tirar os áudios do Brasil (por ordem de prioridade)
+1. **Do nicho (prioridade 1):** o som que aparece em Reels ou TikToks de mães brasileiras recentes (contas acima, buscas `site:tiktok.com` com #maternidadereal, #maedeprimeiraviagem, #vidademae, #maternidadecomhumor, ou `site:instagram.com/reel`), com a URL do vídeo como prova. Limite: Instagram e TikTok bloqueiam a leitura automática das páginas, então muitas vezes só aparece o título. Quando não der para provar o som, não invente.
+2. **Em alta no Brasil (prioridade 2):** rankings brasileiros com data.
+   - Spotify "Top Reels BR", a playlist oficial das músicas mais usadas nos Reels do Brasil, atualizada toda semana: https://open.spotify.com/playlist/37i9dQZF1DWZfgYWkleB01 . Em 17/12 não foi possível ler as faixas daqui (nem pelo conector do Spotify nem pelo WebFetch). Tente de novo e, se falhar, use as outras fontes.
+   - Metricool, "Músicas em alta no Instagram" (pt-BR, mensal, com dados do Soundcharts do mercado brasileiro): https://metricool.com/pt/musicas-em-alta-instagram/
+   - TokChart Brasil (áudios do TikTok que mais crescem no Brasil, atualizado todo dia; só os 10 primeiros são abertos): https://tokchart.com/pt-br/audios-do-tiktok
+3. **Internacional (só se faltar opção brasileira, e sempre marcado assim):** SocialPilot, Virlo, Dash Social.
+
+Cuidado: muitos sons em alta no Brasil são funk com letra explícita. Para conteúdo com bebê, só sugira música com letra adequada.
