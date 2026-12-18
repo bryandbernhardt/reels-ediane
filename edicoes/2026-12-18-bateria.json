@@ -1,0 +1,57 @@
+{
+  "clips": [
+    {"arquivo": "../brutos/FOTO_2704.mp4", "inicio": 0.0, "fim": 5.0, "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"},
+    {"arquivo": "../brutos/FOTO_2694.mp4", "inicio": 0.0, "fim": 5.0, "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"},
+    {"arquivo": "../brutos/FOTO_0D42.mp4", "inicio": 0.0, "fim": 4.5, "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"}
+  ],
+  "textos": [
+    {"texto": "Bateria da mãe:\n1%...", "de": 0.0, "ate": 5.0},
+    {"texto": "Carregador turbo:\numa gargalhada\ndessas", "de": 5.0, "ate": 10.0},
+    {"texto": "100% de novo.\nEnvia pra mãe que\nrecarrega assim", "de": 10.0}
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que está com a bateria em 1% 🔋😅\n\nPrimeiro, aquela cara de mãe cansada no carro, e o bebê na cadeirinha me encarando com a mesma seriedade. Aí vem uma gargalhada de bebê dessas, de boca aberta e mãozinha pra cima, e pronto: carregou tudo de novo. Maternidade real, sem filtro.\n\nMaternidade com humor é assim: o cansaço não some, mas um sorriso de bebê recarrega a gente mais rápido que qualquer café 💛\n\nQual é o seu carregador turbo nos dias de cansaço? Conta aqui 👇\nEnvia pra uma mãe que recarrega com uma risada de bebê 🥹\n\n💾 Salva pra lembrar disso no próximo dia de 1%\n➡️ Me segue pra mais vida de mãe com humor e muito amor\n\n#maternidadereal #maternidadecomhumor #maternidadesemculpa #maternar #maternidade",
+  "seo_por_que": [
+    "1ª linha curta já é a chamada de envio (\"Envia pra mãe que...\"), formato que, pelas métricas citadas no brief, é o que puxa compartilhamento na conta; o mesmo 'Envia pra...' aparece na tela no fim do vídeo; a frase de identificação ('Bateria da mãe: 1%') entra já no primeiro frame.",
+    "Palavras-chave do brief escritas de forma natural: 'mãe cansada' e 'maternidade real' (1º parágrafo) e 'maternidade com humor' (abre o 2º parágrafo), mais 'sorriso de bebê' (2º parágrafo) e 'vida de mãe' (CTA de seguir).",
+    "Pergunta fácil e leve ('Qual é o seu carregador turbo nos dias de cansaço?') para puxar comentários, seguida de uma segunda chamada de envio por identificação.",
+    "Mesma estrutura do exemplo aprovado (gancho, 2 parágrafos curtos, pergunta + envio, salva + segue, hashtags), descrevendo só o que aparece nas três fotos, sem afirmar gênero, idade ou nome do bebê.",
+    "5 hashtags de nicho brasileiras do brief: #maternidadereal (núcleo), #maternidadecomhumor (tom), #maternidadesemculpa (cansaço sem culpa), #maternar e #maternidade (36% de participação no grupo, best-hashtags, dado de 07/2025); só 2 se repetem em relação ao 17/12. Ficaram de fora #maedemenino/#maedemenina e #maedeprimeiraviagem (não confirmados)."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@nycolle.nicolau, repostado por @metropolesoficial (TikTok)",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7446436208303017221",
+      "o_que_inspirou": "Referência só de ESTRUTURA (vídeo de 09/12/2024, fora da janela de 14 dias; a fonte diz que voltou a viralizar): a gargalhada do bebê como virada do vídeo, aqui virando o 'carregador turbo' depois da cara séria da mãe."
+    },
+    {
+      "criadora": "@marinagalbuquerque (TikTok)",
+      "url": "https://www.tiktok.com/@marinagalbuquerque/video/7655025513261681941",
+      "o_que_inspirou": "Referência só de ESTRUTURA (vídeo de 24/06/2026, fora da janela de 14 dias): humor de maternidade real com gancho de identificação curto, que aqui virou 'Bateria da mãe: 1%' e a chamada de envio."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Headlights (feat. KIDDO) - Alok, Alan Walker e KIDDO",
+      "prioridade": "alta_br",
+      "por_que": "Está na posição 5 da Metricool de novembro de 2026 no Brasil, com +19,5 mil novos Reels em 28 dias (sem confirmação no nicho), e o clima leve e animado, com letra em inglês sem conteúdo explícito, dá o empurrão da selfie cansada no carro para a gargalhada de boca aberta do bebê.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram: novembro de 2026 (lida em 18/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Anunciação - Alceu Valença",
+      "prioridade": "alta_br",
+      "por_que": "Está na posição 7 da Metricool de novembro de 2026 no Brasil, com +18 mil novos Reels em 28 dias (sem confirmação no nicho), e o clima emotivo e leve acompanha a passagem da bateria em 1% para o '100% de novo' da mãe sorrindo na luz dourada.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram: novembro de 2026 (lida em 18/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Anjos (Pra Quem Tem Fé) - O Rappa",
+      "prioridade": "alta_br",
+      "por_que": "É a 1ª da Metricool de novembro de 2026 no Brasil, com +47 mil novos Reels em 28 dias (sem confirmação no nicho), e o clima emotivo e de gratidão combina com o final '100% de novo', na foto da mãe sorrindo para o bebê na luz dourada.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram: novembro de 2026 (lida em 18/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    }
+  ]
+}

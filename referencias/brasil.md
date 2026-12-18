@@ -19,6 +19,8 @@ Fonte: Modash, "Top 20 Mom Influencers in São Paulo" e "Top 20 Brazilian Family
 | @monicapellet | 165 mil | 3,95% | 30,4 mil | mãe, SP |
 | @rafanemvem | 585 mil | 8,54% | 344 mil | mãe, SP, engajamento muito alto |
 
+Perfis do TikTok achados em 18/12/2026, sem métricas: @marinagalbuquerque (humor de maternidade real, legendas de identificação), @_vozdemae (maternidade real e emotiva), @graodegente (humor e ironia de mãe solo, usa #maternidadecomhumor).
+
 Perfis de humor de mãe encontrados na busca, ainda sem métricas: @shelly.lima_oficial (bio: "humor, maternidade, vida real"), @memesdemae, @maternidadesemfiltro23, @andressareiis (maternidade real com humor, segundo a Influency.me).
 
 ### Grandes (servem para ver o que vira assunto, não para comparar números)
@@ -36,6 +38,8 @@ Ranking da Influency.me para o Dia das Mães de 2026, divulgado pelo Meio & Mens
    - Spotify "Top Reels BR", a playlist oficial das músicas mais usadas nos Reels do Brasil, atualizada toda semana: https://open.spotify.com/playlist/37i9dQZF1DWZfgYWkleB01 . Em 17/12 não foi possível ler as faixas daqui (nem pelo conector do Spotify nem pelo WebFetch). Tente de novo e, se falhar, use as outras fontes.
    - Metricool, "Músicas em alta no Instagram" (pt-BR, mensal, com dados do Soundcharts do mercado brasileiro): https://metricool.com/pt/musicas-em-alta-instagram/
    - TokChart Brasil (áudios do TikTok que mais crescem no Brasil, atualizado todo dia; só os 10 primeiros são abertos): https://tokchart.com/pt-br/audios-do-tiktok
+   - Para achar vídeos BR de mãe e bebê que viralizaram (com o @ da criadora e às vezes o som): o #tiktoknotícias do @metropolesoficial no TikTok e as seções de "viralizou" da TNH1 e da Revista Crescer (achados em 18/12/2026).
+   - Dica: a data de um vídeo do TikTok sai do número do vídeo (ID >> 32 = data em Unix), mesmo quando a página está bloqueada. Serve para conferir a janela de 14 dias.
 3. **Internacional (só se faltar opção brasileira, e sempre marcado assim):** SocialPilot, Virlo, Dash Social.
 
 Cuidado: muitos sons em alta no Brasil são funk com letra explícita. Para conteúdo com bebê, só sugira música com letra adequada.
