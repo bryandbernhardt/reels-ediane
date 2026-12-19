@@ -21,6 +21,8 @@ Fonte: Modash, "Top 20 Mom Influencers in São Paulo" e "Top 20 Brazilian Family
 
 Perfis do TikTok achados em 18/12/2026, sem métricas: @marinagalbuquerque (humor de maternidade real, legendas de identificação), @_vozdemae (maternidade real e emotiva), @graodegente (humor e ironia de mãe solo, usa #maternidadecomhumor).
 
+Achado em 19/12/2026, sem métricas: @alicemarchaleski no TikTok (humor de mãe de primeira viagem, texto principal na tela, usa #maternidadecomhumor).
+
 Perfis de humor de mãe encontrados na busca, ainda sem métricas: @shelly.lima_oficial (bio: "humor, maternidade, vida real"), @memesdemae, @maternidadesemfiltro23, @andressareiis (maternidade real com humor, segundo a Influency.me).
 
 ### Grandes (servem para ver o que vira assunto, não para comparar números)
@@ -39,6 +41,8 @@ Ranking da Influency.me para o Dia das Mães de 2026, divulgado pelo Meio & Mens
    - Metricool, "Músicas em alta no Instagram" (pt-BR, mensal, com dados do Soundcharts do mercado brasileiro): https://metricool.com/pt/musicas-em-alta-instagram/
    - TokChart Brasil (áudios do TikTok que mais crescem no Brasil, atualizado todo dia; só os 10 primeiros são abertos): https://tokchart.com/pt-br/audios-do-tiktok
    - Para achar vídeos BR de mãe e bebê que viralizaram (com o @ da criadora e às vezes o som): o #tiktoknotícias do @metropolesoficial no TikTok e as seções de "viralizou" da TNH1 e da Revista Crescer (achados em 18/12/2026).
+   - Outras fontes brasileiras de vídeos de mãe e bebê que viralizaram (achadas em 19/12/2026): Pais e Filhos (matérias de "viraliza", às vezes com o @), a seção "viralizou" da Folha Vitória (https://www.folhavitoria.com.br/viralizou/, traz números e o nome da música quando há) e os resumos diários da Quenty (https://quenty.com.br/).
+   - Hashtags: o best-hashtags (https://best-hashtags.com/hashtag/maternidade/) mostra a contagem de posts das hashtags brasileiras de maternidade (dados de jul/2025).
    - Dica: a data de um vídeo do TikTok sai do número do vídeo (ID >> 32 = data em Unix), mesmo quando a página está bloqueada. Serve para conferir a janela de 14 dias.
 3. **Internacional (só se faltar opção brasileira, e sempre marcado assim):** SocialPilot, Virlo, Dash Social.
 
