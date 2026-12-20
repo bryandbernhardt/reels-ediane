@@ -1,0 +1,83 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 4.0,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Aqui em casa mudou\na chefia...",
+      "de": 0.0,
+      "ate": 4.5
+    },
+    {
+      "texto": "Quando a mãe tenta\nsentar um minutinho:",
+      "de": 4.5,
+      "ate": 8.5
+    },
+    {
+      "texto": "Salário: esse olhar.\nManda pra uma mãe\nque também bate ponto",
+      "de": 8.5
+    }
+  ],
+  "posicao_texto": 0.64,
+  "som_original": 0.0,
+  "legenda": "Manda pra mãe que já entendeu quem manda na casa agora 😂👶\n\nDepois que o bebê chega, a gente ganha uma nova chefia: supervisiona tudo lá do banco de trás, fiscaliza cada passo e faz aquela cara de espanto quando a mãe cansada tenta sentar um minutinho. Rotina com bebê é expediente sem horário de saída.\n\nMas maternidade com humor é isso: a chefia é exigente, só que paga com um olhar desses, e a gente aceita o contrato na hora 💛\n\nQual é a ordem que o bebê da sua casa mais dá? Responde aqui embaixo 👇\nEnvia pra uma mãe que também bate ponto pra uma chefia de fralda 😅\n\n💾 Salva pra mostrar pra chefia quando pedir aumento\n➡️ Me segue pra mais vida de mãe sob nova direção (a do bebê) 😂\n\n#maternidadecomhumor #humordemae #maternidadereal #vidademae #rotinadobebe",
+  "seo_por_que": [
+    "A 1ª linha já é uma chamada de envio ('Manda pra mãe que já entendeu quem manda...'), aparece antes do 'mais' e repete a ideia da tela; o brief aponta a chamada de envio na tela e na 1ª linha da legenda como formato do nicho, e o verbo 'Manda' varia o 'Envia pra mãe que' das edições anteriores.",
+    "Palavras-chave do brief escritas de forma natural: 'mãe cansada' e 'rotina com bebê' no 1º parágrafo, 'maternidade com humor' no 2º e 'vida de mãe' no CTA de seguir.",
+    "Pergunta fácil e brincalhona ('Qual é a ordem que o bebê da sua casa mais dá?') para puxar comentários, seguida de uma segunda chamada de envio por identificação ('Envia pra uma mãe que também bate ponto pra uma chefia de fralda'); depois o salva + segue no formato do exemplo aprovado, com frases novas.",
+    "A legenda parte das três fotos (banco de trás do carro, cara de espanto no cadeirão, olhar na luz dourada) e usa termos neutros (bebê, chefia), sem afirmar gênero, idade ou nome.",
+    "5 hashtags de nicho brasileiras do brief: #maternidadecomhumor e #humordemae (tom do vídeo), #maternidadereal e #vidademae (núcleo do perfil) e #rotinadobebe (rotina, usada por criadora BR do nicho). Ficaram de fora #maedemenino (afirmaria gênero) e #maedeprimeiraviagem (escolha por tom, não por falta de evidência)."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@jordanianaira, repostado por @metropolesoficial (TikTok)",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7594937550578535688",
+      "o_que_inspirou": "Referência só de ESTRUTURA, de 'referencias_estrutura_fora_da_janela' (vídeo de 13/01/2026; nenhum conteúdo do nicho na janela servia): o 'olhar julgador' do bebê contra a fofura, que aqui virou a cara séria de 'chefia' na cadeirinha e a cara de espanto no cadeirão."
+    },
+    {
+      "criadora": "@nycolle.nicolau, repostado por @metropolesoficial (TikTok)",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7446436208303017221",
+      "o_que_inspirou": "Referência só de ESTRUTURA, de 'referencias_estrutura_fora_da_janela' (vídeo de 09/12/2024): a mãe faz uma frase de ironia e a reação do bebê 'responde', como aqui a cara de espanto quando a mãe tenta sentar."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Penteadeira (Ao Vivo) - Bruno & Marrone",
+      "prioridade": "alta_br",
+      "por_que": "É a mais forte das três no dado: posição 3 da lista da Metricool de músicas em alta no Instagram no Brasil, com +29,9 mil Reels novos em 28 dias e crescimento de 1.410% (sem confirmação no nicho). O clima emotivo, com letra romântica de saudade sem nada explícito, funciona como contraste engraçado com o 'expediente' e casa com o 'Salário: esse olhar' do final; use o trecho melódico.",
+      "fonte": "Metricool, Músicas em alta no Instagram: novembro de 2026 (atualizada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "É Preciso Dar um Jeito, Meu Amigo - Erasmo Carlos",
+      "prioridade": "alta_br",
+      "por_que": "Está na posição 4 da lista da Metricool de músicas em alta no Instagram no Brasil, com +25 mil Reels novos em 28 dias (sem confirmação no nicho), e o clima reflexivo e leve de 'dar um jeito' combina com a mãe cansada sob as ordens da chefia até a virada do olhar na luz dourada.",
+      "fonte": "Metricool, Músicas em alta no Instagram: novembro de 2026 (atualizada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Anunciação - Alceu Valença",
+      "prioridade": "alta_br",
+      "por_que": "Está na posição 7 da lista da Metricool de músicas em alta no Instagram no Brasil, com +18 mil Reels novos em 28 dias (sem confirmação no nicho), e o clima alegre de festa e expectativa deixa o 'expediente' com a chefia ainda mais engraçado até o 'Salário: esse olhar'. Já tinha sido sugerida em 18/12.",
+      "fonte": "Metricool, Músicas em alta no Instagram: novembro de 2026 (atualizada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    }
+  ]
+}
