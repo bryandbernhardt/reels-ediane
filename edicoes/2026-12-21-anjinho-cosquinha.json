@@ -1,0 +1,72 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 4.0,
+      "fim": 11.9,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 6.0,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Quem mais já ouviu:\n“é anjinho fazendo\ncosquinha”?",
+      "de": 0.0,
+      "ate": 7.9
+    },
+    {
+      "texto": "Agora a cosquinha\né comigo. Envia pra\nmãe que ouviu isso!",
+      "de": 7.9
+    }
+  ],
+  "posicao_texto": 0.67,
+  "som_original": 0.0,
+  "legenda": "Sorriu dormindo? É anjinho fazendo cosquinha 😇\n\nQuem nunca ouviu isso olhando um bebê sorrindo dormindo? O recém-nascido ali, de macacão, encostado na almofada de nuvens, e do nada abre um sorrisão de olhos fechados 🥹\n\nHoje o sorriso virou gargalhada de bebê, de boca aberta e mãozinha pra cima, e o anjinho passou o serviço: agora a cosquinha é com a mãe 💛\n\nE aí, na sua família diziam que era anjinho, sonho ou \"só reflexo\"? Conta aqui 👇\nEnvia pra uma mãe que já ouviu essa do anjinho 😅\n\n💾 Salva pra lembrar disso no próximo sorriso dormindo\n➡️ Me segue pra mais vida de mãe, com ditado popular e tudo 👶\n\n#maternidadecomhumor #maternidadereal #recemnascido #maternidadedivertida #vidademae",
+  "seo_por_que": [
+    "A 1ª linha curta traz o ditado popular brasileiro que é o gancho do vídeo ('Sorriu dormindo? É anjinho fazendo cosquinha'), aparece antes do 'mais' e repete a frase da tela no primeiro frame; a tela abre com 'Quem mais já ouviu', variação do gancho de identificação 'Quem mais é assim?', e fecha com a chamada 'Envia pra...', o formato que o brief aponta como o que mais puxa compartilhamento.",
+    "Palavras-chave do brief escritas de forma natural: 'bebê sorrindo dormindo' e 'recém-nascido' no 1º parágrafo, 'gargalhada de bebê' no 2º (sem repetir o 'maternidade com humor é isso' de 20/12; o tom de humor fica na hashtag #maternidadecomhumor), e 'vida de mãe' no CTA de seguir.",
+    "A legenda descreve só o que aparece nos clipes (macacão, almofada de nuvens, sorrisão de olhos fechados, gargalhada de boca aberta e mãozinha pra cima) e usa só termos neutros (bebê, recém-nascido), sem gênero, idade exata ou nome; a diferença de idade entre os dois clipes é explicada pela piada (o anjinho fazia cosquinha, agora é a mãe), sem repetir o 'o tempo voa' de 16/12.",
+    "Pergunta fácil e cultural ('anjinho, sonho ou só reflexo?') para puxar comentários com histórias de família, seguida de uma segunda chamada de envio; depois o salva + segue do exemplo aprovado, com complementos novos ('lembrar disso no próximo sorriso dormindo' e 'com ditado popular e tudo') para não repetir as fórmulas de 14/12 e 15/12.",
+    "5 hashtags de nicho brasileiras do brief: #maternidadecomhumor (tom), #maternidadereal (núcleo), #recemnascido (clipe do 80C6), #maternidadedivertida (nicho menor de humor) e #vidademae. Ficaram de fora #maedeprimeiraviagem (não está confirmado que é o primeiro bebê) e hashtags de gênero."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@nycolle.nicolau, repostado por @metropolesoficial (TikTok)",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7446436208303017221",
+      "o_que_inspirou": "Referência só de ESTRUTURA (vídeo de 09/12/2024, fora da janela de 14 dias; o Metrópoles diz que voltou a viralizar): uma frase da mãe seguida da gargalhada do bebê como resposta, que aqui virou o ditado do 'anjinho' respondido pela gargalhada na selfie."
+    },
+    {
+      "criadora": "@gabriellecmrr (Gabrielle Cardoso, Anápolis-GO)",
+      "url": "https://www.maisgoias.com.br/cidades/anapolis/em-anapolis-menino-de-4-anos-nega-ter-tomado-sorvete-mas-boca-suja-de-chocolate-o-entrega-veja-video/",
+      "o_que_inspirou": "Referência de ESTRUTURA dentro da janela (matéria de 07/12/2026, mas o vídeo foi gravado em setembro e a criança é maior que o público da Ediane): gancho em forma de pergunta e virada pela 'prova' na cara da criança, aqui a pergunta 'Quem mais já ouviu...?' e a gargalhada como prova de quem faz cosquinha agora."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Boa Sorte / Good Luck - Vanessa da Mata e Ben Harper",
+      "prioridade": "alta_br",
+      "por_que": "Está no item 6 da lista de novembro de 2026 da Metricool de músicas em alta no Instagram no Brasil (publicada em 23/11, página modificada em 15/12/2026; curadoria editorial com dados do Soundcharts para o mercado brasileiro, não ranking oficial), com cerca de 18 mil Reels, descrita como 'suave e bilíngue; para despedidas, viagens e novas fases' (sem confirmação no nicho), e o clima suave acompanha o sorriso do recém-nascido dormindo e a passagem para a nova fase da gargalhada; a letra fala do fim de um relacionamento, sem nada impróprio, então vale usar só o trecho mais melódico.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram, lista de novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026; curadoria com dados do Soundcharts para o mercado brasileiro)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Conto de Fadas (Ao Vivo) - Israel & Rodolffo",
+      "prioridade": "alta_br",
+      "por_que": "Está no item 8 da mesma lista de novembro de 2026 da Metricool (publicada em 23/11, página modificada em 15/12/2026; curadoria com dados do Soundcharts para o mercado brasileiro), indicada para 'bom humor e relacionamentos' e com o maior crescimento percentual da lista (9.799% em 28 dias, a partir de uma base pequena, como a própria página ressalva), e o clima leve combina com o tom de brincadeira do 'anjinho' e com a virada para a gargalhada; atenção: já foi sugerida em 17/12, a evidência não é nova, e a letra fala de um romance de engano (nada explícito, mas o tema não é de bebê), então use o trecho mais animado sem letra marcante ou deixe como 2ª opção.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram, lista de novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026; curadoria com dados do Soundcharts para o mercado brasileiro)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "All I Want for Christmas Is You - Mariah Carey",
+      "prioridade": "internacional",
+      "por_que": "Referência INTERNACIONAL, não brasileira: está em 1º lugar no ranking MUNDIAL de Instagram Reels do Soundcharts, com 32M Reels (sem filtro Brasil; a página não tem data, foi lida em 21/12/2026); como apoio, o DGABC registrou mais de 40 milhões de reproduções no Spotify no Brasil, mas com dados de dezembro de 2025. Sem confirmação no nicho. O clima festivo e alegre casa com a gargalhada de boca aberta e mãozinha pra cima da virada e com a semana do Natal.",
+      "fonte": "Soundcharts, ranking Instagram Reels mundial (página sem data, lida em 21/12/2026)",
+      "url": "https://soundcharts.com/pt/songs/instagram-reels"
+    }
+  ]
+}
