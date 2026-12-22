@@ -1,0 +1,89 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 4.0,
+      "fim": 7.3,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Mãe pedindo pro\nPapai Noel: só uma\nnoite de sono inteira",
+      "de": 0.0,
+      "ate": 3.3
+    },
+    {
+      "texto": "O bebê quando\nleu a cartinha:",
+      "de": 3.3,
+      "ate": 7.8
+    },
+    {
+      "texto": "O presente já tá\nno colo. Envia pra\nmãe que pediu sono!",
+      "de": 7.8
+    }
+  ],
+  "posicao_texto": 0.67,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que só pediu sono pro Papai Noel 🎅😴\n\nNessa semana de Natal, a cartinha de mãe é curtinha: uma noite de sono inteira, por favor. Enquanto isso, o bebê sorrindo dormindo, abrindo a boquinha devagar como quem nem desconfia do pedido... e depois aquela cara de espanto no cadeirão, como quem leu a cartinha e achou um absurdo 😂\n\nNatal com bebê tem dessas: o sono pode até não chegar, mas o presente já está no colo, naquela luz dourada de fim de tarde. Humor de mãe é rir do pedido e agradecer pelo presente 💛\n\nE na sua cartinha, o que estaria escrito: sono, banho demorado ou café ainda quente? Conta aqui 👇\nMarca uma mãe que escreveria a mesmíssima cartinha 😅\n\n💾 Salva pra reler na véspera de Natal\n➡️ Me segue pra mais humor de mãe nessa reta final do ano 🎄\n\n#maternidadecomhumor #maternidadereal #vidademae #nataldobebe #maternidadesemfiltro",
+  "seo_por_que": [
+    "A 1ª linha é curtíssima e já é a chamada de envio ('Envia pra mãe que só pediu sono pro Papai Noel'), o formato que mais puxa compartilhamento na conta; aparece antes do 'mais' e repete o tema do 1º quadro, que abre com o gancho de identificação 'Mãe pedindo pro Papai Noel...' e fecha com 'Envia pra mãe que pediu sono!' na tela. Para não repetir a mesma chamada uma 3ª vez, o CTA da legenda virou 'Marca uma mãe que escreveria a mesmíssima cartinha'.",
+    "Tema de fim de ano só pelo texto ('nessa semana de Natal', que continua verdadeiro se o post sair em qualquer dia até o Natal), sem afirmar que é o primeiro Natal do bebê e sem citar enfeites que não aparecem nos clipes.",
+    "Palavras-chave do brief escritas de forma natural: 'bebê sorrindo dormindo' no 1º parágrafo, 'Natal com bebê' e 'humor de mãe' no 2º; 'maternidade real' e 'vida de mãe' ficam nas hashtags para não repetir as frases-fórmula de dias anteriores.",
+    "A legenda descreve só o que aparece nos clipes (boquinha abrindo e sorriso dormindo no 80C6, cara de espanto no cadeirão, colo na luz dourada) com palavras novas, sem repetir 'almofada de nuvens' de 19/12 e 21/12, e usa termos neutros, sem gênero, idade ou nome do bebê.",
+    "Pergunta de múltipla escolha fácil (sono, banho demorado ou café quente) para gerar comentários de identificação, seguida de um convite de compartilhamento com palavras diferentes da 1ª linha e da tela; salva + segue com complementos novos ('reler na véspera de Natal' e 'nessa reta final do ano').",
+    "5 hashtags de nicho brasileiras do brief: #maternidadecomhumor (tom), #maternidadereal (núcleo), #vidademae, #nataldobebe (tema de dezembro, sem o 'primeiro') e #maternidadesemfiltro; ficaram de fora #maedeprimeiraviagem, #primeironataldobebe e hashtags de gênero."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@jordanianaira, repostado por @metropolesoficial (TikTok)",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7594937550578535688",
+      "o_que_inspirou": "Referência só de ESTRUTURA (vídeo de 13/01/2026, fora da janela de 14 dias): a mãe pede algo e o bebê 'responde' com uma cara de julgamento, contraste entre fofura e atitude; aqui o pedido ao Papai Noel é 'respondido' pela cara de espanto no cadeirão."
+    },
+    {
+      "criadora": "@nycolle.nicolau, repostado por @metropolesoficial (TikTok)",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7446436208303017221",
+      "o_que_inspirou": "Referência só de ESTRUTURA (repost de 09/12/2024, fora da janela de 14 dias): fala da mãe seguida da reação do bebê como resposta, em formato de meme de identificação."
+    },
+    {
+      "criadora": "várias mães famosas (Lore Improta, Tati Machado, Isa Scherer e outras), via Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/11/famosos-que-vao-passar-o-primeiro-natal-com-os-filhos-em-2026-veja-quem-aumentou-a-familia/",
+      "o_que_inspirou": "Dentro da janela (11/12/2026): mostra que 'Natal com bebê' é pauta em dezembro; usamos só o tema de Natal no texto, sem a ideia de 'primeiro Natal', que não está confirmada."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Anunciação - Alceu Valença",
+      "prioridade": "alta_br",
+      "por_que": "É a 7ª da lista de músicas em alta no Instagram da Metricool de novembro de 2026 (curadoria com dados do Soundcharts associados ao Brasil, cerca de 18 mil novos Reels em 28 dias, sem confirmação no nicho). A página diz que o ritmo do clássico traz 'uma atmosfera de festa e expectativa' e indica a música para vídeos de encontros, preparativos e momentos especiais; a expectativa casa com a mãe esperando o presente da cartinha, e o clima alegre sustenta a virada da cara de espanto. Letra adequada para bebê.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram, lista de novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Uni, Duni, Tê - Trem da Alegria e The Fevers",
+      "prioridade": "alta_br",
+      "por_que": "Está na mesma lista de novembro de 2026 da Metricool (curadoria com dados do Brasil, cerca de 37 mil novos Reels em 28 dias, sem confirmação no nicho), descrita como cantiga nostálgica e engraçada, e o tom infantil de brincadeira combina com o bebê 'lendo a cartinha' com cara de espanto; letra infantil, adequada.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram, lista de novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Anjos (Pra Quem Tem Fé) - O Rappa",
+      "prioridade": "alta_br",
+      "por_que": "É o 1º da lista de novembro de 2026 da Metricool (curadoria com dados do Brasil, cerca de 47 mil novos Reels em 28 dias, sem confirmação no nicho), com 'mensagem de esperança', e o clima emotivo acompanha o sorriso dormindo e o fecho no colo na luz dourada, mas é menos engraçado que as duas primeiras; letra sem nada impróprio.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram, lista de novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    }
+  ]
+}
