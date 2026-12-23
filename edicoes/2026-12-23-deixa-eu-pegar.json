@@ -1,0 +1,89 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 0.0,
+      "fim": 4.0,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Natal em família:\n“deixa eu pegar\num pouquinho?”",
+      "de": 0.0,
+      "ate": 4.0
+    },
+    {
+      "texto": "A mãe contando\nquantos colos\nainda faltam...",
+      "de": 4.0,
+      "ate": 9.0
+    },
+    {
+      "texto": "De volta pro colo da mãe.\nEnvia pra quem ouve\n“deixa eu pegar”!",
+      "de": 9.0
+    }
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que vai ouvir “deixa eu pegar” nesse Natal 🎄😅\n\nNatal com bebê é assim: mal chega na família e já começa a fila do “deixa eu pegar um pouquinho?”. O bebê franze a testa até dormindo, a mãe fica de olho contando os colos... e quando volta pro colo dela, a gargalhada sai na hora 😂\n\nMaternidade com humor é rir da maratona de colos sabendo que o preferido é o da mãe 💛\n\nQuantas vezes você acha que vai ouvir “deixa eu pegar” na ceia? Chuta um número aqui 👇\nMarca uma mãe que já está contando os colos da ceia 😅\n\n💾 Salva pra lembrar na hora da ceia\n➡️ Me segue pra mais vida de mãe com bom humor nesse fim de ano\n\n#maternidadecomhumor #maternidadereal #vidademae #amordemae #maternidadeleve",
+  "seo_por_que": [
+    "A 1ª linha é curta e já é a chamada de envio com a frase que toda mãe brasileira conhece ('deixa eu pegar'), formato que mais puxou compartilhamento na conta; aparece antes do 'mais' e repete o gancho de identificação do 1º quadro e o 'Envia pra quem ouve deixa eu pegar' da tela final.",
+    "Tema de Natal diferente da cartinha de 22/12: agora é a visita da família e a fila de colos na ceia; 'nesse Natal' continua verdadeiro em 23, 24 ou 25/12, sem afirmar primeiro Natal e sem citar enfeites ou árvore que não aparecem.",
+    "Palavras-chave do brief em texto natural: 'Natal com bebê' no 1º parágrafo, 'maternidade com humor' no 2º e 'vida de mãe' no 'Me segue'; 'maternidade real' e 'amor de mãe' ficam nas hashtags.",
+    "A legenda descreve só o que aparece: testa franzida dormindo (80C6, 0–4 s, trecho pouco usado), a mãe séria de olho (selfie do carro) e a gargalhada no colo (2694); termos neutros, sem gênero, idade ou nome do bebê, e sem inventar fatos da família.",
+    "Pergunta fácil de responder com um número ('quantas vezes vai ouvir deixa eu pegar?') para gerar comentários, seguida de 'Marca uma mãe que já está contando os colos da ceia' na parte 3, como nas legendas anteriores; o 'Marca' aqui puxa marcação nos comentários, enquanto o 'Envia' da 1ª linha e da tela puxa compartilhamento por direct.",
+    "5 hashtags de nicho do brief: #maternidadecomhumor (tom), #maternidadereal (núcleo), #vidademae, #amordemae (fecho no colo) e #maternidadeleve; ficaram de fora #primeironatal (não confirmado) e hashtags de gênero."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "Anitta (celebridade; vídeo no X, via Quenty)",
+      "url": "https://quenty.com.br/resumo/13-dezembro-2026/anitta-acalma-baby-chorando-em-video-e-fas-brincam-com-a-vibe-de-mae-de-menina-da-cantora",
+      "o_que_inspirou": "Dentro da janela (13/12/2026): a fonte mostra a mãe consolando o bebê que chorava, um momento de colo que viralizou; aqui inspirou só o fecho no colo da mãe."
+    },
+    {
+      "criadora": "@laismouradesouza, @vida6silveira, @vanessaalthman e outros (trend 'quem a criança olha primeiro', via SBT News)",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/quem-a-crianca-olha-primeiro-trend-nas-redes-mostra-vinculo-afetivo-entre-pais-e-filhos",
+      "o_que_inspirou": "Referência só de ESTRUTURA (matéria de 08/05/2026, FORA da janela de 14 dias): a preferência do bebê por uma pessoa como resposta da piada; aqui, entre todos os colos da família, a resposta é o colo da mãe."
+    },
+    {
+      "criadora": "@thaysjube (Thaís Jubé), Instagram, via Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/video-de-natal-gravado-em-goiania-viraliza-assista/",
+      "o_que_inspirou": "Dentro da janela (11/12/2026), mas fora do nicho e publi: só a estrutura natalina de começo cotidiano e frase final curta de impacto."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Uni, Duni, Tê - Trem da Alegria e The Fevers",
+      "prioridade": "alta_br",
+      "por_que": "É o item 2 da lista de músicas em alta no Instagram da Metricool de novembro de 2026 (+37 mil novos Reels em 28 dias, com dados associados ao Brasil segundo a Metricool, indicada para enquetes, sem confirmação no nicho), e o 'uni, duni, tê' de escolher quem vai é a trilha perfeita para a família disputando quem pega o bebê; letra infantil.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram: novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "É Preciso Dar um Jeito, Meu Amigo - Erasmo Carlos",
+      "prioridade": "alta_br",
+      "por_que": "É o item 4 da mesma lista da Metricool de novembro de 2026 (+25 mil novos Reels em 28 dias, indicada para mostrar como se resolveu um imprevisto, sem confirmação no nicho), e combina com a cara séria da mãe no meio da maratona de colos antes de 'dar um jeito' e trazer o bebê de volta; letra sem nada impróprio.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram: novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Fé (Ao Vivo) - Caetano Veloso e Maria Bethânia",
+      "prioridade": "alta_br",
+      "por_que": "É o item 9 da lista da Metricool de novembro de 2026 (+17 mil novos Reels em 28 dias, indicada para homenagens, sem confirmação no nicho), opção mais suave se a Ediane quiser destacar o carinho do fecho no colo em vez da piada; letra adequada.",
+      "fonte": "Metricool pt-BR, Músicas em alta no Instagram: novembro de 2026 (publicada em 23/11, página modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    }
+  ]
+}
