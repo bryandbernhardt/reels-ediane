@@ -1,0 +1,89 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 2.0,
+      "fim": 6.5,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Esperar a meia-noite\nde Natal? O bebê\njá tá no 5º sonho",
+      "de": 0.0,
+      "ate": 4.5
+    },
+    {
+      "texto": "E a mãe? Firme e\nforte (só que não)",
+      "de": 4.5,
+      "ate": 9.5
+    },
+    {
+      "texto": "Natal no fuso\nhorário do bebê.\nEnvia pra mãe desse fuso!",
+      "de": 9.5
+    }
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que agora acha meia-noite tarde demais 😴🎄\n\nNa noite de Natal, o relógio é outro: enquanto todo mundo conta os minutos, o bebê já está no quinto sonho, entre um resmungo e um sorrisinho. E a mãe? Fingindo que aguenta acordada até a meia-noite 😅\n\nNa vida de mãe, o Natal acontece no fuso horário do bebê: é o sono do bebê que marca a hora da festa, e o melhor presente é esse nariz com nariz 💛\n\nAí na sua casa, quem dorme primeiro na noite de Natal: você ou o bebê? Conta aqui 👇\nMarca uma mãe que já vive no fuso horário do bebê 😂\n\n💾 Salva pra lembrar desse Natal com bebê\n➡️ Me segue pra mais maternidade com humor e rotina com bebê\n\n#maternidadecomhumor #maternidadereal #vidademae #natalcombebe #humordemae",
+  "seo_por_que": [
+    "A 1ª linha é curta e já é a chamada de envio ('Envia pra mãe que...'), formato que o brief aponta como motor de compartilhamento no nicho (suposição, sem dado da conta); aparece antes do 'mais', repete a identificação do 1º quadro e conversa com o 'Envia pra mãe desse fuso!' da tela final.",
+    "Ângulo de véspera/noite de Natal novo (esperar a meia-noite x sono do bebê), diferente da cartinha pedindo sono (22/12) e da fila de colos (23/12); 'acha meia-noite tarde demais' e 'noite de Natal' valem tanto em 24 quanto em 25/12, sem afirmar primeiro Natal nem citar árvore, enfeites ou ceia, que não aparecem.",
+    "Palavras-chave do brief em texto natural: 'vida de mãe' e 'sono do bebê' no 3º bloco, 'Natal com bebê' no 'Salva', e 'maternidade com humor' e 'rotina com bebê' no 'Me segue'; o 2º bloco abre com 'Na noite de Natal' e a meia-noite aparece uma vez só nos textos da tela.",
+    "A legenda e a tela descrevem só o que aparece: o bebê dormindo entre resmungo e sorrisinho (80C6, 2,0–6,5 s, corte inédito), a mãe com cara cansada na selfie do carro (2704; o texto 2 fala só da mãe, sem dizer que o bebê dorme, porque na foto ele está acordado olhando a câmera) e o nariz com nariz na luz dourada (0D42); termos neutros, sem gênero, idade ou nome do bebê.",
+    "Pergunta de resposta fácil e binária ('quem dorme primeiro: você ou o bebê?') para gerar comentários, seguida de 'Marca uma mãe que já vive no fuso horário do bebê' na parte 3; o 'Envia' da 1ª linha e da tela puxa direct, o 'Marca' puxa comentário.",
+    "5 hashtags de nicho do brief: #maternidadecomhumor (tom), #maternidadereal (núcleo, maior volume), #vidademae, #natalcombebe (data, sem afirmar 'primeiro') e #humordemae; ficou de fora #primeironataldobebe por não ser confirmado."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "Ygor Lima (influenciador baiano; o @ não aparece na matéria), via Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/24/influenciador-baiano-viraliza-com-brincadeira-de-natal-entre-pais-separados-veja/",
+      "o_que_inspirou": "Dentro da janela (24/12/2026), mas fora do nicho mãe e bebê (Natal em família): a estrutura de expectativa e revelação; aqui, a expectativa de 'esperar a meia-noite' é quebrada pelo bebê que já está no 5º sonho."
+    },
+    {
+      "criadora": "Virginia Fonseca (mãe famosa; o @ não aparece na fonte), via Quenty",
+      "url": "https://quenty.com.br/resumo/24-dezembro-2026/virginia-fonseca-recria-o-proprio-meme-da-dj-vi-fonseca-na-vespera-de-natal-e-divide-a-internet",
+      "o_que_inspirou": "Dentro da janela (24/12/2026), nicho vizinho: só a ideia de que rituais da véspera engajam; aqui o ritual é esperar a meia-noite. O áudio dela NÃO foi usado (tem duplo sentido)."
+    },
+    {
+      "criadora": "@thaysjube (Thaís Jubé), Instagram, via Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/video-de-natal-gravado-em-goiania-viraliza-assista/",
+      "o_que_inspirou": "Matéria de 11/12/2026 (a página não informa a data do vídeo), mas publi fora do nicho: a virada emotiva no fim; aqui a piada do cansaço termina no nariz com nariz de 'Natal no fuso horário do bebê'."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Então é Natal - Simone",
+      "prioridade": "alta_br",
+      "por_que": "É o item 1 do ranking Ecad das músicas com 'Natal' no título mais tocadas no Brasil nos últimos 5 anos (ranking de 2025, divulgado pela Band em 16/12/2025, soma de 5 anos de execução; não é ranking de Reels de dez/2026; sem confirmação no nicho); versão infantil lançada no YouTube do Mundo Bita em 18/12/2026 (a matéria não cita uso em Reels); o clima aconchegante de noite de Natal casa com o bebê dormindo e com o final no nariz com nariz; letra adequada.",
+      "fonte": "Band (ranking Ecad), 16/12/2025; Folha de Pernambuco, 18/12/2026",
+      "url": "https://www.band.com.br/entretenimento/entao-e-natal-e-cancao-mais-ouvida-nas-festas-de-fim-de-ano-veja-ranking-202512161055 ; https://www.folhape.com.br/cultura/simone-mundo-bita-entao-natal/530676/"
+    },
+    {
+      "nome": "Natal das Crianças - Black Out",
+      "prioridade": "alta_br",
+      "por_que": "É o item 5 do mesmo ranking Ecad (ranking de 2025, divulgado pela Band em 16/12/2025, soma de 5 anos de execução; não é ranking de Reels de dez/2026; sem confirmação no nicho), e o tom infantil e fofo combina com o bebê sorrindo dormindo e com a piada do 'fuso horário do bebê'; letra infantil.",
+      "fonte": "Band (ranking Ecad), 16/12/2025",
+      "url": "https://www.band.com.br/entretenimento/entao-e-natal-e-cancao-mais-ouvida-nas-festas-de-fim-de-ano-veja-ranking-202512161055"
+    },
+    {
+      "nome": "Vem Chegando o Natal - Aline Barros",
+      "prioridade": "alta_br",
+      "por_que": "É o item 2 do ranking Ecad das músicas de Natal mais tocadas no Brasil nos últimos 5 anos (ranking de 2025, divulgado pela Band em 16/12/2025, soma de 5 anos de execução; ranking acumulado e de um ano atrás, não é ranking de Reels de dez/2026; sem confirmação no nicho); o 'vem chegando' combina com a contagem até a meia-noite que a mãe tenta aguentar; letra alegre e adequada.",
+      "fonte": "Band (ranking Ecad), 16/12/2025",
+      "url": "https://www.band.com.br/entretenimento/entao-e-natal-e-cancao-mais-ouvida-nas-festas-de-fim-de-ano-veja-ranking-202512161055"
+    }
+  ]
+}
