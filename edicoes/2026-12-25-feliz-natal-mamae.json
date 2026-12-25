@@ -1,0 +1,85 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 8.5,
+      "fim": 12.4,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Feliz Natal, mamãe!\nQue toda careta\nvire sorriso",
+      "de": 0.0,
+      "ate": 3.9
+    },
+    {
+      "texto": "Que não faltem\nmomentos assim,\nnariz com nariz",
+      "de": 3.9,
+      "ate": 9.4
+    },
+    {
+      "texto": "e gargalhadas assim.\nEnvia esse Feliz Natal\npra uma mamãe!",
+      "de": 9.4
+    }
+  ],
+  "posicao_texto": 0.68,
+  "som_original": 0.0,
+  "legenda": "Envia esse Feliz Natal pra uma mamãe 🎄💛\n\nHoje o desejo vai pra todas as mães vivendo um Natal com bebê: que toda careta vire sorriso (até dormindo), que não faltem momentos de pertinho e que a casa se encha de gargalhada. Maternidade real tem cansaço, mas também tem isso aqui 🥹\n\nQual é o seu desejo de mãe pra hoje? Conta aqui 👇\nEnvia pra uma mãe que precisa ler isso hoje 💌\n\n💾 Salva pra mandar de novo pra uma mãe no próximo Natal\n➡️ Me segue pra mais vida de mãe com leveza e humor\n\n#maternidadereal #natalcombebe #vidademae #maternidadeleve",
+  "seo_por_que": [
+    "A 1ª linha é curta e já é a chamada de envio ('Envia esse Feliz Natal pra uma mamãe'), o formato que o brief aponta como motor de compartilhamento; no dia 25 as pessoas já estão mandando mensagens de Feliz Natal, então o Reel vira a própria mensagem a ser enviada, e a tela final repete a chamada.",
+    "Ângulo novo do dia 25: um desejo de Natal para outras mães (não para si), diferente da cartinha pedindo sono (22/12), da fila de colos (23/12) e de esperar a meia-noite (24/12); não afirma primeiro Natal nem cita árvore, presentes ou ceia.",
+    "Cada frase descreve o que aparece no trecho: careta que vira sorrisinho dormindo (80C6, 8,5–12,4 s, o trecho menos usado), nariz com nariz na luz dourada (0D42) e a gargalhada no colo (2694); termos neutros, sem gênero, idade ou nome do bebê.",
+    "Palavras-chave do brief em texto natural: 'Natal com bebê' e 'maternidade real' no 2º bloco e 'vida de mãe' no 'Me segue'.",
+    "Pergunta aberta e fácil ('Qual é o seu desejo de mãe pra hoje?') para gerar comentários, seguida de um segundo 'Envia pra uma mãe...' no fim do corpo.",
+    "Legenda mais enxuta que as anteriores (um parágrafo só), com a chamada de envio direto na 1ª linha, como o brief recomenda.",
+    "4 hashtags de nicho do brief: #maternidadereal (núcleo), #natalcombebe (data, sem afirmar 'primeiro'), #vidademae e #maternidadeleve (tom do vídeo); #primeironatal ficou de fora por não ser confirmado."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@thaysjube (Thaís Jubé), em campanha de @enviosinternacionaisexpress, via Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/video-de-natal-gravado-em-goiania-viraliza-assista/",
+      "o_que_inspirou": "Matéria de 11/12/2026 (dentro da janela de 14 dias), mas fora do nicho mãe e bebê: a estrutura de Natal que termina numa frase curta de acolhimento; aqui o Reel inteiro é um recado carinhoso que fecha com a chamada de envio."
+    },
+    {
+      "criadora": "post no X sem @ informado (Anitta acalmando a bebê Baby), via Quenty",
+      "url": "https://quenty.com.br/resumo/13-dezembro-2026/anitta-acalma-baby-chorando-em-video-e-fas-brincam-com-a-vibe-de-mae-de-menina-da-cantora",
+      "o_que_inspirou": "Matéria de 13/12/2026 (dentro da janela), nicho vizinho (famosa com bebê, não é perfil de mãe): a virada choro -> calma com recepção de 83% de elogio; aqui a abertura usa a careta que vira sorrisinho dormindo."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Então é Natal - Simone",
+      "prioridade": "alta_br",
+      "por_que": "É o item 1 do ranking Ecad das músicas de Natal mais tocadas no Brasil em 5 anos (Band, 16/12/2025; ranking acumulado de execução, não de Reels, sem confirmação no nicho) e é a trilha clássica do dia 25, perfeita para um Reel que é uma mensagem de Feliz Natal para outra mãe; letra adequada.",
+      "fonte": "Band (ranking Ecad), 16/12/2025",
+      "url": "https://www.band.com.br/entretenimento/entao-e-natal-e-cancao-mais-ouvida-nas-festas-de-fim-de-ano-veja-ranking-202512161055"
+    },
+    {
+      "nome": "Headlights (feat. KIDDO) - Alok, Alan Walker e KIDDO",
+      "prioridade": "alta_br",
+      "por_que": "Está no item 5 da lista Metricool pt-BR de músicas em alta no Instagram de novembro de 2026 (+19,5 mil novos Reels em 28 dias; curadoria publicada em 23/11, sem confirmação no nicho), e a batida pede corte na virada para a gargalhada final; letra adequada.",
+      "fonte": "Metricool pt-BR, 'Músicas em alta no Instagram: novembro de 2026', 23/11/2026 (modificada em 15/12/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Rather Be (feat. Jess Glynne) - Clean Bandit",
+      "prioridade": "internacional",
+      "por_que": "Música gringa usada por mães brasileiras (@laismouradesouza) na trend 'quem a criança olha primeiro', segundo o SBT News de 08/05/2026 (prova antiga, fora da janela de 14 dias), e o clima leve e alegre combina com o nariz com nariz e a gargalhada no colo; letra adequada.",
+      "fonte": "SBT News, 08/05/2026",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/quem-a-crianca-olha-primeiro-trend-nas-redes-mostra-vinculo-afetivo-entre-pais-e-filhos"
+    }
+  ]
+}
