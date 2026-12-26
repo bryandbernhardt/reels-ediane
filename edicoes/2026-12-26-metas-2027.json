@@ -1,0 +1,85 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 4.2,
+      "fim": 7.2,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Metas de mãe pra 2027:\ndormir 8 horas\nseguidas...",
+      "de": 0.0,
+      "ate": 5.0
+    },
+    {
+      "texto": "Meta 2: almoçar\nantes de esfriar\n(o bebê: “oi?!”)",
+      "de": 5.0,
+      "ate": 9.5
+    },
+    {
+      "texto": "Spoiler: quem dorme\né o bebê. Envia pra\nmãe com essa meta!",
+      "de": 9.5
+    }
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que também tem “dormir 8 horas” na lista de 2027 😴📝\n\nFim de ano com bebê é assim: a lista de metas de ano novo de mãe já tá pronta (dormir 8 horas seguidas, almoçar antes de esfriar...), o bebê olha com essa cara de “oi?!” e aí vem o spoiler: quem dorme é o bebê 😂\n\nMaternidade real com humor: as metas mudam, o amor só aumenta 💛\n\nQual é a sua meta de mãe pra 2027? Conta aqui 👇\nEnvia pra uma mãe que vai rir dessa lista 💌\n\n💾 Salva pra conferir essa lista no fim de 2027\n➡️ Me segue pra mais metas (e realidades) de mãe\n\n#maternidadecomhumor #maternidadereal #vidademae #rotinacombebe",
+  "seo_por_que": [
+    "A 1ª linha é curta e já é a chamada de envio com identificação ('Envia pra mãe que também tem “dormir 8 horas” na lista de 2027'), o formato dos posts com mais compartilhamentos; a tela final repete a chamada.",
+    "Gancho de fim de ano sem repetir o Natal (22 a 25/12) nem o 'tempo voa' (16/12): o formato 'metas de ano novo da mãe x realidade' listado no brief, com a lista de metas aparecendo na hora em que todo mundo está fazendo a sua.",
+    "Cada frase bate com a cena: meta de dormir na selfie cansada no carro (2704), meta de almoçar e o 'oi?!' na cara de espanto do filtro no cadeirão (6B82), e o spoiler 'quem dorme é o bebê' no recém-nascido dormindo com sorrisinho (80C6, 4,2–7,2 s, trecho nítido e fora dos borrões). Termos neutros, sem gênero, idade ou nome do bebê.",
+    "Palavras-chave do brief em texto natural: 'fim de ano com bebê' e 'metas de ano novo de mãe' no 2º bloco, 'maternidade real' no 3º bloco; o 'Me segue' fecha com 'metas (e realidades) de mãe', amarrando o tema.",
+    "Pergunta fácil de responder ('Qual é a sua meta de mãe pra 2027?') para gerar comentários, seguida de um segundo 'Envia pra uma mãe...'; o 'Salva' tem motivo concreto (conferir a lista no fim de 2027).",
+    "Não afirma fatos fora do vídeo (nada de primeiro réveillon, viagem ou festa).",
+    "4 hashtags de nicho do brief: #maternidadecomhumor (tom do vídeo), #maternidadereal (núcleo), #vidademae e #rotinacombebe (sono e almoço com bebê); #primeiroreveillon ficou de fora por não ser fato confirmado."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "Larissa Andressa (mãe; @ não informado), filho Rafael, via Quenty",
+      "url": "https://quenty.com.br/resumo/22-dezembro-2026/rafael-de-2-anos-com-14-graus-de-miopia-ve-o-rosto-da-mae-com-nitidez-pela-primeira-vez-e-comove-o-brasil",
+      "o_que_inspirou": "Matéria de 22/12/2026 (dentro da janela de 14 dias), mãe com criança: a estrutura curta com uma reação de surpresa da criança no meio e um final leve que tira a tensão; aqui a surpresa é a cara de espanto do cadeirão e o final é o sorrisinho dormindo."
+    },
+    {
+      "criadora": "Carol Peixinho (@carolpeixinho), com o filho Bento, via TV Prime / Correio Braziliense",
+      "url": "https://tvprime.correiobraziliense.com.br/noticia/420048/celebridades/carol-peixinho-compartilha-novo-registro-com-o-filho-e-repercute-esse-nenem-e-muito-26122026",
+      "o_que_inspirou": "Post de 25/12/2026 (dentro da janela), nicho vizinho (famosa com bebê): mãe se arrumando para o fim de ano com o bebê acompanhando, com o bebê como destaque no fim; aqui a mãe com a lista de metas abre e o bebê fecha o vídeo. A fonte não descreve texto na tela nem música."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Conto de Fadas (Ao Vivo) - Israel & Rodolffo",
+      "prioridade": "alta_br",
+      "por_que": "Está na lista Metricool pt-BR de músicas em alta no Instagram de novembro de 2026, indicada para 'vídeos bem-humorados de expectativa versus realidade' (em alta no Brasil, sem confirmação no nicho), exatamente a lógica de metas de 2027 x realidade com bebê; letra adequada.",
+      "fonte": "Metricool pt-BR (curadoria, não ranking oficial), lista de novembro, 23/11/2026",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Boa Sorte / Good Luck - Vanessa da Mata e Ben Harper",
+      "prioridade": "alta_br",
+      "por_que": "Está na lista Metricool pt-BR de novembro de 2026, indicada para 'anúncios de mudanças' (em alta no Brasil, sem confirmação no nicho), e o refrão 'boa sorte' cai bem na virada para a lista de metas de 2027; a letra fala de fim de relacionamento, mas não tem nada impróprio para vídeo com bebê.",
+      "fonte": "Metricool pt-BR (curadoria, não ranking oficial), lista de novembro, 23/11/2026",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Clareou - Xande de Pilares",
+      "prioridade": "alta_br",
+      "por_que": "Está na lista Metricool pt-BR de novembro de 2026, indicada para 'celebrações e conquistas importantes' (em alta no Brasil, sem confirmação no nicho), e o samba alegre dá clima de virada do ano para as metas de 2027; letra adequada.",
+      "fonte": "Metricool pt-BR (curadoria, não ranking oficial), lista de novembro, 23/11/2026",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    }
+  ]
+}
