@@ -1,0 +1,96 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 4.0,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Minha retrospectiva\nde mãe 2026.\nFase 1: sobreviver",
+      "de": 0.0,
+      "ate": 4.5
+    },
+    {
+      "texto": "Fase 2: descobrir\nque o bebê tem\nopinião pra tudo",
+      "de": 4.5,
+      "ate": 8.5
+    },
+    {
+      "texto": "Fase 3: virar\no mundo inteiro\nde alguém",
+      "de": 8.5,
+      "ate": 13.0
+    },
+    {
+      "texto": "Fase 4: sorrir com\nessa gargalhada. Envia\npra mãe dessas 4 fases!",
+      "de": 13.0
+    }
+  ],
+  "posicao_texto": 0.69,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que também passou por essas 4 fases em 2026 🥹😂\n\nRetrospectiva de mãe 2026 em 4 fases: sobreviver ao cansaço, descobrir que o bebê tem opinião pra tudo, virar o mundo inteiro de alguém e, no fim, sorrir com cada gargalhada.\n\nFim de ano com bebê pede isso: olhar pra trás e rir junto 💛 Maternidade real é feita dessas fases.\n\nQual foi a sua fase favorita desse ano? Conta aqui 👇\nEnvia pra uma mãe que merece essa retrospectiva 💌\n\n💾 Salva pra lembrar desse ano\n➡️ Me segue pra começar 2027 rindo da maternidade junto comigo\n\n#maternidadecomhumor #maternidadereal #vidademae #maternidadeleve",
+  "seo_por_que": [
+    "A 1ª linha é curta e já é a chamada de envio com identificação ('Envia pra mãe que também passou por essas 4 fases em 2026'), o formato dos posts com mais compartilhamentos; a tela final repete a chamada ('Envia pra mãe dessas 4 fases!').",
+    "Ideia nova de fim de ano, sem repetir metas de 2027 (26/12), Natal (22 a 25/12) nem 'tempo voa' (16/12): o formato 'Retrospectiva 2026 da mãe' do brief, com um clipe por fase e conjunto de 4 clipes ainda não usado ({2704, 6B82, 0D42, 2694}).",
+    "Gancho de identificação no 1º segundo ('Minha retrospectiva de mãe 2026. Fase 1: sobreviver') e cada fase bate com a cena: sobreviver na selfie séria no carro (2704), 'opinião pra tudo' na cara de espanto do filtro no cadeirão (6B82), 'virar o mundo inteiro de alguém' no nariz com nariz da luz dourada (0D42) e 'sorrir com essa gargalhada' na selfie da mãe sorrindo com o bebê gargalhando no colo (2694). Termos neutros, sem gênero, idade ou nome do bebê.",
+    "Palavras-chave do brief em texto natural: 'retrospectiva de mãe 2026' no 2º bloco, 'fim de ano com bebê' e 'maternidade real' no 3º; o 'Me segue' fecha com uma frase nova de virada de ano ('começar 2027 rindo da maternidade junto comigo'), sem repetir a de 18/12.",
+    "Pergunta fácil de responder ('Qual foi a sua fase favorita desse ano?') para gerar comentários, seguida de um segundo 'Envia pra uma mãe...'. Legenda enxuta, como as que foram melhor na conta.",
+    "Não afirma fatos fora do vídeo (nada de primeiro réveillon, viagem, festa ou idade do bebê).",
+    "4 hashtags de nicho do brief: #maternidadecomhumor (tom do vídeo), #maternidadereal (núcleo), #vidademae e #maternidadeleve (fecho fofo); #maedeprimeiraviagem ficou de fora por não ser fato confirmado."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@sabrinasato, via NSC Total",
+      "url": "https://www.nsctotal.com.br/entretenimento/sabrina-sato-mostra-o-primeiro-natal-do-filho-rio-quase-mudei-o-nome-dele-pra-natalino",
+      "o_que_inspirou": "Carrossel de 25/12/2026 (dentro da janela de 14 dias; não é Reel): começa com piada leve de identificação e vira para a emoção no fim; aqui as fases 1 e 2 são humor (sobreviver, opinião pra tudo) e as fases 3 e 4 viram para o lado fofo."
+    },
+    {
+      "criadora": "@valleriahair (Vall), ES, via Tribuna Online",
+      "url": "https://www.instagram.com/reel/DgGbNTmA7Yz/",
+      "o_que_inspirou": "Reel de 23/11/2026, noticiado pela Tribuna Online em 26/11/2026 (FORA da janela de 14 dias, só referência de estrutura), 4,6 milhões de visualizações: o final emotivo com a reação do bebê como clímax; aqui o fecho é a gargalhada do bebê no colo da mãe."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Anjos (Pra Quem Tem Fé) - O Rappa",
+      "prioridade": "alta_br",
+      "por_que": "Está na lista 'Músicas em alta no Instagram: novembro de 2026' da Metricool pt-BR (23/11/2026; curadoria com dados do mercado brasileiro, não ranking oficial), cujo texto sugere a música justamente para retrospectivas de dezembro, o que encaixa na retrospectiva de mãe em 4 fases (atenção: já foi sugerida em edições anteriores).",
+      "fonte": "Metricool pt-BR, 23/11/2026 (lista de novembro)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "MORENA - Luan Santana",
+      "prioridade": "alta_br",
+      "por_que": "Segundo o blog cut.pro (04/12/2026), é a 2ª colocada entre as músicas do Brasil na retrospectiva anual 'Ano no TikTok 2026' (balanço do ano no TikTok, não ranking semanal de Reels nem confirmação no nicho de mães), o que conversa com o tema retrospectiva, e o clima leve e romântico acompanha a virada para as fases fofas (nariz com nariz e gargalhada); a letra é romance de casal (sem nada explícito), então vale usar só um trecho curto.",
+      "fonte": "cut.pro (retrospectiva TikTok 2026 Brasil), 04/12/2026",
+      "url": "https://cut.pro/pt-BR/blog/tiktok-retrospectiva-2026-trends-brasil"
+    },
+    {
+      "nome": "Rather Be (feat. Jess Glynne) - Clean Bandit",
+      "prioridade": "internacional",
+      "por_que": "Música internacional que, segundo o SBT News de 08/05/2026 (fonte de maio, fora da janela de 14 dias), embalou o vídeo da mãe brasileira @laismouradesouza na trend 'Quem a criança olha primeiro', e o clima alegre de família combina com o nariz com nariz e a gargalhada do fim (também foi sugerida em 25/12).",
+      "fonte": "SBT News, 08/05/2026",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/quem-a-crianca-olha-primeiro-trend-nas-redes-mostra-vinculo-afetivo-entre-pais-e-filhos"
+    }
+  ]
+}
