@@ -1,0 +1,96 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 4.0,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 4.9,
+      "fim": 7.0,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Essa semana entre\nNatal e Ano Novo:\nque dia é hoje?",
+      "de": 0.0,
+      "ate": 5.0
+    },
+    {
+      "texto": "Segunda? Domingo?\nO bebê também\nnão faz ideia",
+      "de": 5.0,
+      "ate": 11.1
+    },
+    {
+      "texto": "Pra mãe de bebê,\né o ano inteiro! Envia\npra mãe sem calendário",
+      "de": 11.1
+    }
+  ],
+  "posicao_texto": 0.7,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que também não sabe que dia é hoje 📅😅\n\nA semana entre o Natal e o Ano Novo é aquela em que ninguém sabe que dia é hoje: segunda? domingo? feriado? O bebê também não faz ideia e segue no próprio ritmo, entre uns olhos arregalados, uma soneca e uma gargalhada 😂\n\nSó que, na vida de mãe, isso não dura uma semana: com bebê em casa, o calendário vira “antes da soneca” e “depois do banho” o ano inteiro 💛\n\nSem olhar o celular: que dia é hoje? Conta aqui 👇\nMarca uma mãe que vive perguntando “hoje é que dia?” 💌\n\n💾 Salva pra quando alguém te perguntar que dia é hoje\n➡️ Me segue pra mais maternidade com humor (seja lá que dia for)\n\n#maternidadecomhumor #maternidadereal #vidademae #rotinacombebe",
+  "seo_por_que": [
+    "A 1ª linha é curta e já é a chamada de envio com identificação ('Envia pra mãe que também não sabe que dia é hoje'), o formato dos posts com mais compartilhamentos da conta; a tela final repete a chamada ('Envia pra mãe sem calendário').",
+    "Ideia nova e do momento: a semana entre o Natal e o Ano Novo em que ninguém sabe que dia é (sugestão do brief), com a virada 'pra mãe de bebê é o ano inteiro'; não repete Natal (22 a 25/12), metas de 2027 (26/12), retrospectiva (27/12) nem o réveillon, que fica para 31/12.",
+    "Conjunto de clipes novo, de 4 clipes: {2704, 6B82, 80C6, 2694} (todos os conjuntos de 3 já foram usados). Gancho no 1º segundo na selfie cansada no carro (2704); 'Segunda? Domingo?' na cara de espanto do filtro (6B82) e 'O bebê também não faz ideia' seguindo no sorrisinho dormindo tranquilo (80C6, 4,9–7,0 s, trecho mais nítido, fora das quedas de nitidez de 3,7 e 7,5 s); a virada final na mãe sorrindo com o bebê gargalhando (2694). Termos neutros, sem gênero, idade ou nome do bebê. A tela final foi quebrada em 'Pra mãe de bebê, / é o ano inteiro! Envia / pra mãe sem calendário' (16, 22 e 22 caracteres), sem deixar palavra solta no fim da linha.",
+    "Palavras-chave do brief em texto natural: 'semana entre o Natal e o Ano Novo' e 'que dia é hoje' no 2º bloco, 'vida de mãe' no 3º e 'maternidade com humor' no 'Me segue'.",
+    "Pergunta de resposta instantânea ('Sem olhar o celular: que dia é hoje?') para gerar comentários, seguida de um 'Marca uma mãe que...' (para não repetir o 'Envia pra' da 1ª linha); o 'Salva' brinca com o próprio tema.",
+    "Não afirma fatos fora do vídeo (nada de primeiro réveillon, viagem, festa ou idade); 'depois do banho' em vez de citar mamada, para não supor forma de alimentação. No 2º bloco, a foto do filtro é descrita como 'uns olhos arregalados', sem repetir a expressão 'cara de “oi?!”' já usada em 26/12.",
+    "4 hashtags de nicho do brief: #maternidadecomhumor (tom), #maternidadereal (núcleo, maior volume), #vidademae e #rotinacombebe (a rotina que vira o calendário); #primeiroreveillon e #anonovo ficaram de fora por não serem o tema nem fato confirmado."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "trend brasileira sem criadora identificada ('Ceia às 22h, eu já às 17h', TikTok), via Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-27",
+      "o_que_inspirou": "Edições de 24 e 27/12/2026 (dentro da janela de 14 dias), fora do nicho de mães, TikTok e não Instagram, 249 mil visualizações no exemplo citado: o texto curto de contraste em poucas linhas sobre o calendário das festas; aqui o contraste é 'que dia é hoje?' x 'pra mãe de bebê é o ano inteiro'."
+    },
+    {
+      "criadora": "trend brasileira sem criadora identificada ('POV: o clima da família no fim do ano', Instagram), via Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-27",
+      "o_que_inspirou": "Edições de 24 e 27/12/2026 (dentro da janela), fora do nicho de mães, 135,3 mil visualizações no exemplo citado: texto no topo + sequência de reações; aqui as reações são a cara cansada da mãe, o 'oi?!' e a gargalhada do bebê."
+    },
+    {
+      "criadora": "@sabrinasato (Sabrina Sato), via NSC Total",
+      "url": "https://www.nsctotal.com.br/entretenimento/sabrina-sato-mostra-o-primeiro-natal-do-filho-rio-quase-mudei-o-nome-dele-pra-natalino",
+      "o_que_inspirou": "Post de fotos de 25/12/2026 (dentro da janela; não é Reel): humor leve no começo e virada afetiva no fim; aqui a confusão de datas abre e a gargalhada fecha."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Primavera - Jorge & Mateus",
+      "prioridade": "alta_br",
+      "por_que": "Aparece na lista 'Spotify Brasil: músicas que mais subiram' do Nosso Clã de 27/12/2026 (62º, +24 posições; ranking de streams, não de Reels; sem confirmação no nicho; single lançado em 22/10/2026), e a letra romântica e esperançosa sobre as estações que passam e voltam (sem nada impróprio, segundo a Billboard Brasil) combina com o calendário que se perde entre o Natal e o Ano Novo; não sugerida antes.",
+      "fonte": "Nosso Clã — Trends, edição de 27/12/2026",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-27"
+    },
+    {
+      "nome": "Beija Flor - Henrique e Juliano",
+      "prioridade": "alta_br",
+      "por_que": "É o áudio da trend do TikTok 'Casal dançando na festa, câmera na mão', com 412,5 mil visualizações segundo o Nosso Clã de 26/12/2026 (TikTok, não Instagram; sem confirmação no nicho), e o sertanejo romântico conhecido das festas pode acompanhar a virada para a gargalhada no colo; a fonte não diz qual gravação é (se for 'Flor e o Beija-Flor', a letra é de amor e saudade, sem nada impróprio); não sugerida antes.",
+      "fonte": "Nosso Clã — Trends, edição de 26/12/2026",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-26"
+    },
+    {
+      "nome": "Irmão da Lua, Amigo das Estrelas - Zezé Di Camargo & Luciano",
+      "prioridade": "alta_br",
+      "por_que": "Aparece na lista 'Spotify Brasil: músicas que mais subiram' do Nosso Clã de 27/12/2026 (43º, +26 posições, 576.373 streams no dia; há 249 dias no ranking; streams, não Reels; sem confirmação no nicho), e o tom nostálgico e esperançoso (música de 2003 que voltou a subir, não é música de fim de ano) acompanha a virada afetiva 'pra mãe de bebê é o ano inteiro'; letra de saudade e reencontro, romântica sem nada explícito, e não sugerida antes.",
+      "fonte": "Nosso Clã — Trends, edição de 27/12/2026",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-27"
+    }
+  ]
+}
