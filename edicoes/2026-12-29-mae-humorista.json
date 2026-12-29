@@ -1,0 +1,97 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    },
+    {
+      "arquivo": "../brutos/FOTO_6B82.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "19n7_3pp1HO5MpfYlGsxMvLhlH4gEZFOm"
+    },
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 4.9,
+      "fim": 7.0,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 5.5,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Toda mãe de bebê vira\nhumorista: caretas,\nvozinhas, barulhinhos...",
+      "de": 0.0,
+      "ate": 5.0
+    },
+    {
+      "texto": "Às vezes a plateia\nestranha a piada...\nàs vezes cochila",
+      "de": 5.0,
+      "ate": 11.6
+    },
+    {
+      "texto": "Mas quando a plateia\nri assim, é casa cheia!\nEnvia pra mãe humorista",
+      "de": 11.6
+    }
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que virou humorista depois do bebê 🎤😂\n\nToda mãe de bebê vira atração de um show diário: careta, vozinha fina, barulhinho, música inventada... E a plateia é das mais exigentes. Tem hora que faz cara de quem não entendeu nada, tem hora que cochila no meio do número 😴\n\nMas quando o bebê solta uma risada dessas, é casa cheia e aplauso de pé 💛 Humor de mãe é isso: a gente faz de tudo por esse sorriso.\n\nQual é o número que mais faz o bebê rir aí na sua casa? Conta aqui 👇\nMarca uma mãe que faz stand-up todo dia pro bebê 💌\n\n💾 Salva pra lembrar que a sua plateia é a mais fiel\n➡️ Me segue pra mais maternidade com humor e vida de mãe de verdade\n\n#maternidadecomhumor #humordemae #maternidadereal #vidademae #maedebebe",
+  "seo_por_que": [
+    "A 1ª linha curta já é a chamada de envio com identificação ('Envia pra mãe que virou humorista depois do bebê'), o formato dos posts com mais compartilhamentos da conta; a tela final repete a chamada ('Envia pra mãe humorista').",
+    "Ideia nova: a mãe de bebê como humorista e o bebê como plateia (estranha a piada, cochila, ri). Não repete nenhum tema da lista (nada de Natal, metas, retrospectiva, que dia é hoje ou réveillon) e evita o ângulo de 'chefia/fiscal' (20/12) e de 'cosquinha' (21/12). Não cita pai, avós, idade, gênero, mamada, calor ou viagem.",
+    "Conjunto de clipes ainda não usado, de 4 clipes: {0D42, 6B82, 80C6, 2694}. Gancho no 1º segundo no nariz com nariz da luz dourada (0D42: a mãe 'em cena'); 'a plateia estranha a piada' na cara de espanto do filtro no cadeirão (6B82) e 'às vezes cochila' no recém-nascido dormindo (80C6, 4,9–7,0 s, o trecho mais nítido, fora das quedas de 3,7 e 7,5 s); 'casa cheia' na gargalhada da selfie (2694). A 2ª frase cobre dois clipes na ordem em que aparecem (como no Reel de 28/12), porque são no máximo 3 frases.",
+    "Frases conferidas contra frases_usadas.txt: sem 'gargalhada dessas' (18/12), 'oi?!' (26/12) ou 'olhos arregalados' (28/12). Quebras em linhas de até 25 caracteres, sem palavra solta.",
+    "Palavras-chave do brief em texto natural: 'mãe de bebê' e 'humor de mãe' no corpo, 'maternidade com humor' e 'vida de mãe' no 'Me segue'.",
+    "Pergunta fácil de responder ('Qual é o número que mais faz o bebê rir aí na sua casa?') para gerar comentários, seguida de 'Marca uma mãe que...' (para não repetir o 'Envia pra' da 1ª linha); o 'Salva' brinca com o tema da plateia.",
+    "Os detalhes do 'show' (careta, vozinha, barulhinho) são ditos como coisa de toda mãe de bebê, não como fato da rotina da Ediane; a descrição só narra o que aparece nos clipes.",
+    "5 hashtags de nicho do brief: #maternidadecomhumor e #humordemae (tom do vídeo), #maternidadereal (maior volume, ~5,37 mi), #vidademae e #maedebebe (público)."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "@anasampaio.psicoterapeuta (mãe brasileira; FORA DA JANELA de 14 dias), via Tribuna Online, Bombou na Rede",
+      "url": "https://www.instagram.com/reel/DbV4MCEqfEZ/",
+      "o_que_inspirou": "Matéria de 05/08/2026 (fora da janela, só referência de estrutura; do nicho, +750 mil views): a mãe faz algo para o bebê e a virada é a 'resposta' do bebê; aqui a mãe faz o 'show' e a virada é a reação da plateia (estranha, cochila, ri)."
+    },
+    {
+      "criadora": "trend brasileira sem criadora identificada ('POV: o clima da família no fim do ano', Instagram), via Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-27",
+      "o_que_inspirou": "Edições de 24 e 27/12/2026 (dentro da janela), fora do nicho de mães, 135,3 mil visualizações no exemplo citado: texto curto na tela + sequência de reações; aqui as reações são as do bebê-plateia."
+    },
+    {
+      "criadora": "Ygor Lima (influenciador baiano; @ não informado pela fonte), via Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/24/influenciador-baiano-viraliza-com-brincadeira-de-natal-entre-pais-separados-veja/",
+      "o_que_inspirou": "Matéria de 24/12/2026 (dentro da janela), fora do nicho (humor de família), mais de 1,5 mi de curtidas somando os posts: partes com a mesma estrutura e a reação como clímax; aqui 'às vezes... às vezes...' prepara a gargalhada final."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "I Will Always Love You (cover) - artista do cover não informado pela fonte",
+      "prioridade": "alta_br",
+      "por_que": "É o som da trend brasileira 'Como tá sendo cozinhar a ceia nesse calor' (Instagram, 5,9 mi de visualizações, Nosso Clã de 28/12/2026; em alta no Brasil, sem confirmação no nicho e a fonte não diz qual cover), e o refrão dramático e exagerado faz o contraste cômico com o 'show' da mãe humorista até a 'casa cheia' da gargalhada; letra de amor sem nada impróprio e não usada no Reel de ontem.",
+      "fonte": "Nosso Clã — Trends do dia nº 64, 28/12/2026",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-28"
+    },
+    {
+      "nome": "Anjos (Pra Quem Tem Fé) - O Rappa",
+      "prioridade": "alta_br",
+      "por_que": "Está em 70º na lista 'Spotify Brasil: músicas que mais subiram' do Nosso Clã de 28/12/2026 (+54 posições, 345.570 streams; ranking de streams, não de Reels; sem confirmação no nicho), e o clima leve e esperançoso acompanha a virada afetiva da plateia que gargalha ao lado da mãe; letra de fé e proteção sem nada impróprio e não usada no Reel de ontem.",
+      "fonte": "Nosso Clã — Spotify Brasil que mais subiram, 28/12/2026",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-28"
+    },
+    {
+      "nome": "Irmão da Lua, Amigo das Estrelas - Zezé Di Camargo & Luciano",
+      "prioridade": "alta_br",
+      "por_que": "Está em 43º na lista 'Spotify Brasil: músicas que mais subiram' do Nosso Clã de 27/12/2026 (+26 posições, 576.373 streams; ranking de streams, não de Reels; sem confirmação no nicho), e o tom fofo combina com o nariz com nariz e o sorrisinho dormindo; fica em 3º por já ter sido sugerida no Reel de ontem (não há outra opção brasileira com evidência e letra conferida).",
+      "fonte": "Nosso Clã — Spotify Brasil que mais subiram, 27/12/2026",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-27"
+    }
+  ]
+}
