@@ -1,0 +1,89 @@
+{
+  "clips": [
+    {
+      "arquivo": "../brutos/FOTO_2704.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "1RRe_MDSkrzvvPxaSv_9Lb8xR-QyJxVgE"
+    },
+    {
+      "arquivo": "../brutos/80C6.mp4",
+      "inicio": 4.4,
+      "fim": 7.1,
+      "drive_id": "1aipQmPE2KAQL0ztIb0M7QFcMQU8hHxRF"
+    },
+    {
+      "arquivo": "../brutos/FOTO_0D42.mp4",
+      "inicio": 0.0,
+      "fim": 4.5,
+      "drive_id": "1wjC08KBbIm1AL_w4SOMf-ZdHMt0HfIkT"
+    },
+    {
+      "arquivo": "../brutos/FOTO_2694.mp4",
+      "inicio": 0.0,
+      "fim": 5.0,
+      "drive_id": "1AosrxNROXCdoPc_RijIbJfogsRhOxMrs"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Réveillon de branco?\nMãe de bebê vai\nde jeans mesmo",
+      "de": 0.0,
+      "ate": 4.5
+    },
+    {
+      "texto": "Pedido da meia-noite:\nmais sorrisos assim\no ano inteiro",
+      "de": 4.5,
+      "ate": 11.7
+    },
+    {
+      "texto": "Simpatia infalível\npra 2027: essa risada.\nEnvia pra uma mãe!",
+      "de": 11.7
+    }
+  ],
+  "posicao_texto": 0.66,
+  "som_original": 0.0,
+  "legenda": "Envia pra mãe que trocou o branco do Réveillon pelo jeans 👖😂\n\nDiz a simpatia que vestir branco na virada traz paz. Mas quem tem bebê sabe: roupa branca não sobrevive a baba, golfada e mãozinha melada até a meia-noite. Réveillon com bebê pede jeans, e tá tudo bem 😅\n\nE se é pra fazer pedido na virada de ano com bebê, que venham mais sorrisos assim em 2027 💛 Porque a simpatia que nunca falha é essa risada no colo.\n\nQual simpatia de Ano Novo você ainda faz depois que virou mãe? Conta aqui 👇\nMarca uma mãe que já desistiu da roupa branca 🤍\n\n💾 Salva pra lembrar da simpatia que nunca falha\n➡️ Me segue pra mais humor de mãe e vida de mãe de verdade\n\n#maternidadecomhumor #humordemae #maternidadereal #vidademae #maternidadeleve",
+  "seo_por_que": [
+    "A 1ª linha curta já é a chamada de envio com identificação ('Envia pra mãe que trocou o branco do Réveillon pelo jeans'), o formato dos posts com mais compartilhamentos da conta; a tela final repete a chamada ('Envia pra uma mãe!').",
+    "Ideia nova para a véspera: as simpatias de Réveillon na versão mãe de bebê (branco pra ter paz → jeans; pedido da meia-noite → mais sorrisos; simpatia infalível → a risada do bebê). Não repete metas (26/12), retrospectiva (27/12), 'que dia é hoje' (28/12) nem o fuso da meia-noite (24/12); o 'jeans' bate com o vestido jeans da selfie no carro (2704), o pedido cai no sorrisão dormindo (80C6, 4,4–7,1 s, fora dos quadros borrados de 3,7 e 7,5 s) e na mãe sorrindo na luz dourada (0D42), e a 'simpatia infalível' na gargalhada (2694).",
+    "Conjunto de clipes ainda não usado: {2704, 80C6, 0D42, 2694} (todos os trios já foram usados), 16,7 s no total; a 2ª frase cobre dois clipes porque são no máximo 3 frases.",
+    "Palavras-chave do brief em texto natural: 'réveillon com bebê' e 'virada de ano com bebê' no corpo, 'humor de mãe' e 'vida de mãe' no 'Me segue'. Não diz onde ou como a Ediane vai passar o Réveillon nem afirma que é o primeiro do bebê (por isso não usa #primeiroreveillon).",
+    "Pergunta fácil ('Qual simpatia de Ano Novo você ainda faz depois que virou mãe?') para gerar comentários, seguida de 'Marca uma mãe que...' para não repetir o 'Envia pra' da 1ª linha; 5 hashtags de nicho do brief: #maternidadecomhumor e #humordemae (tom), #maternidadereal (maior volume), #vidademae e #maternidadeleve (público)."
+  ],
+  "referencias_br": [
+    {
+      "criadora": "mãe influenciadora de três filhos, identidade não confirmada pela fonte (vídeo repercutiu no X), via Quenty 29/12",
+      "url": "https://quenty.com.br/resumo/29-dezembro-2026/mae-mostra-looks-de-natal-dos-tres-filhos-em-video-e-o-visual-do-filho-do-meio-vira-assunto",
+      "o_que_inspirou": "Apresentação de looks de festa de fim de ano em que um visual destoa e vira assunto nos comentários: aqui o 'look' de Réveillon da mãe de bebê destoa da tradição (jeans no lugar do branco)."
+    },
+    {
+      "criadora": "formatos de fim de ano em alta no Instagram BR, sem @, via Nosso Clã (edição de 29/12/2026)",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-29",
+      "o_que_inspirou": "Formatos de virada em alta no Instagram BR (Tudo o que eu quero no Natal é, Retrospectiva do ano, Acho que não fiz muita coisa este ano); aqui adaptamos a ideia de lista de fim de ano para as simpatias de mãe, do humor (jeans) ao pedido afetivo (a risada)."
+    }
+  ],
+  "audios_sugeridos": [
+    {
+      "nome": "Fé (Ao Vivo) - Caetano Veloso e Maria Bethânia",
+      "prioridade": "alta_br",
+      "por_que": "Está em 9º na lista de músicas em alta no Instagram da Metricool pt-BR (lista de novembro, publicada em 23/11/2026, cerca de 17 mil novos Reels em 28 dias, apontada para 'homenagens e mensagens afetivas'; curadoria, não ranking oficial, sem confirmação no nicho), e o clima de fé e esperança combina com o 'pedido da meia-noite' e a virada para a risada do bebê; é a opção mais segura de letra entre as do brief.",
+      "fonte": "Metricool, Músicas em alta no Instagram (23/11/2026)",
+      "url": "https://metricool.com/pt/musicas-em-alta-instagram/"
+    },
+    {
+      "nome": "Eu Te Seguro - Panda",
+      "prioridade": "alta_br",
+      "por_que": "A Band (Retrospectiva 2026, 28/12/2026) diz que 'liderou as músicas mais reproduzidas no Spotify Brasil' no ano (ranking anual de streams, não de Reels, sem confirmação no nicho), e o título de colo e proteção combina com o fechamento no colo da mãe na virada de ano; a letra é romântica, de apoio e proteção, sem nada impróprio: use um trecho do refrão.",
+      "fonte": "Band, Retrospectiva 2026: 10 músicas que marcaram o ano (28/12/2026)",
+      "url": "https://www.band.com.br/entretenimento/retrospectiva-2026-10-musicas-que-estouraram-e-marcaram-o-ano"
+    },
+    {
+      "nome": "Áudio original - titiu (trend 'Né, sorvete?')",
+      "prioridade": "alta_br",
+      "por_que": "Está em 2º no TokChart Brasil de 30/12/2026 (+18.500 vídeos por dia) e no Radar do Brasil da Chatfuel de 29/12/2026 (em alta no Brasil, sem confirmação no nicho), e um áudio falado de humor pode acompanhar a piada do jeans no lugar do branco; é a última opção, porque é trend do TikTok e a fala não foi ouvida: ouça e confira se existe no Instagram antes de usar.",
+      "fonte": "TokChart Brasil (30/12/2026) + Chatfuel Radar do Brasil (29/12/2026)",
+      "url": "https://tokchart.com/pt-br/audios-do-tiktok"
+    }
+  ]
+}
